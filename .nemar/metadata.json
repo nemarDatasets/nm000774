@@ -1,0 +1,156 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sophie Raible": {
+      "orcid": "0000-0002-8836-1120",
+      "affiliations": [
+        {
+          "name": "Maastricht University",
+          "identifier": "https://ror.org/02jz4aj89",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "João Pereira": {},
+    "Foivos Kotsogiannis": {},
+    "Bruno Direito": {
+      "orcid": "0000-0002-3259-8815",
+      "affiliations": [
+        {
+          "name": "University of Coimbra",
+          "identifier": "https://ror.org/04z8k9a98",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Teresa Sousa": {
+      "orcid": "0000-0003-2652-3152",
+      "affiliations": [
+        {
+          "name": "University of Coimbra"
+        }
+      ]
+    },
+    "Manu da Cunha Seiffert": {},
+    "Rik Lavicka": {},
+    "Vendija Skeltona": {},
+    "Daniëlle Evenblij": {},
+    "Assunta Ciarlo": {},
+    "Armin Heinecke": {},
+    "Jacqueline Gädtke": {},
+    "Zeus Tipado": {},
+    "Miguel Castelo-Branco": {
+      "orcid": "0000-0003-4364-6373",
+      "affiliations": [
+        {
+          "name": "University of Coimbra",
+          "identifier": "https://ror.org/04z8k9a98",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Rainer Goebel": {
+      "orcid": "0000-0003-1780-2467",
+      "affiliations": [
+        {
+          "name": "Maastricht University",
+          "identifier": "https://ror.org/02jz4aj89",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brain Innovation (Netherlands)",
+          "identifier": "https://ror.org/03nbnyc28",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Michael Lührs": {
+      "orcid": "0000-0002-5888-0843",
+      "affiliations": [
+        {
+          "name": "Maastricht University",
+          "identifier": "https://ror.org/02jz4aj89",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brain Innovation (Netherlands)",
+          "identifier": "https://ror.org/03nbnyc28",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Bettina Sorger": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23163739",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.64898/2026.06.06.728412",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000774",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000774",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.21033498",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "The MULtiple PAradigms (MULPA) dataset (fNIRS)",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "8.75 GB (451 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "The MULtiple PAradigms (MULPA) dataset is a large, open collection of continuous-wave fNIRS recordings from 57 participants (450 runs, about 40 hours) acquired with a NIRx system at 760 and 850 nm. Participants completed multiple paradigms: emotion, motor action, motor imagery (including a frequency-change variant), music, resting state, and visual tasks. This copy is converted to BIDS-NIRS (SNIRF) with MNI/template optode positions and curated events.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) across seven task paradigms. Recordings were converted to BIDS-NIRS by copying SNIRF objects unchanged, without filtering or resampling, and stripping identifying metadata tags. Events were taken from the source BIDS events files.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "emotion"
+    },
+    {
+      "term": "music"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "data quality"
+    }
+  ],
+  "source_hash": "a6fc91f6e3bae11ee52539b54ebe5c805fc3fb2ebeafc90711bb51956acc1ac8"
+}
