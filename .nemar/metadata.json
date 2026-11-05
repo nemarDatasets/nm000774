@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS across multiple paradigms in adults (Raible et al. 2026)",
+  "description": "A multi-paradigm continuous-wave functional near-infrared spectroscopy (fNIRS) dataset recorded in 57 adults with a NIRx system at 760 and 850 nm. It comprises 450 SNIRF recordings (about 40 hours) covering emotion, motor action, motor imagery, motor imagery with frequency change, music, visual, and resting-state tasks. This BIDS-NIRS copy accompanies a study of how data quality explains inter-individual task differences in a large, open fNIRS dataset.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm across seven task paradigms, with optode positions given in an MNI/template coordinate system. Original recordings in SNIRF format were converted to BIDS-NIRS without filtering, resampling, or cropping, and events were taken from the source events.tsv files.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Sophie Raible": {
       "orcid": "0000-0002-8836-1120",
@@ -82,6 +87,31 @@
     },
     "Bettina Sorger": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "emotion"
+    },
+    {
+      "term": "music"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "data quality"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.23163739",
@@ -109,48 +139,23 @@
       "relation_type": "IsDerivedFrom"
     }
   ],
-  "title": "The MULtiple PAradigms (MULPA) dataset (fNIRS)",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "8.75 GB (451 files)"
   ],
   "formats": [
     ".json",
+    ".md",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".txt"
   ],
-  "description": "The MULtiple PAradigms (MULPA) dataset is a large, open collection of continuous-wave fNIRS recordings from 57 participants (450 runs, about 40 hours) acquired with a NIRx system at 760 and 850 nm. Participants completed multiple paradigms: emotion, motor action, motor imagery (including a frequency-change variant), music, resting state, and visual tasks. This copy is converted to BIDS-NIRS (SNIRF) with MNI/template optode positions and curated events.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at two wavelengths (760 and 850 nm) across seven task paradigms. Recordings were converted to BIDS-NIRS by copying SNIRF objects unchanged, without filtering or resampling, and stripping identifying metadata tags. Events were taken from the source BIDS events files.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "emotion"
-    },
-    {
-      "term": "music"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "data quality"
-    }
-  ],
-  "source_hash": "a6fc91f6e3bae11ee52539b54ebe5c805fc3fb2ebeafc90711bb51956acc1ac8"
+  "source_hash": "8c77e432ae5c3f3a667762db025dc40c05ae1ffee02529995ab8526883d5c82a"
 }
