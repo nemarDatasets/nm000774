@@ -1,0 +1,63 @@
+{
+ "id": "zenodo_21033498",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/zenodo_21033498/bids",
+ "n_recordings": 450,
+ "n_read": 450,
+ "read_errors": [],
+ "by_type": {
+  "raw": {
+   "recordings": 450,
+   "verdict": "OK",
+   "verdict_counts": {
+    "OK": 450
+   },
+   "reasons": {},
+   "units_channels_tsv": {
+    "V": 120600
+   },
+   "units_snirf": {
+    "none": 120600
+   },
+   "median_channel_sd_p50": 0.000990883,
+   "median_channel_sd_range": [
+    2.86883e-05,
+    0.087397
+   ],
+   "median_level_p50": 0.0593051,
+   "magnitude_suggests": {},
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "12.6008": 450
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 1e-06,
+  "time_unit": {
+   "s": 450
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 450,
+  "events_total": 12855,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 4,
+  "n_end_after_recording": 5,
+  "recordings_units_suspect": {},
+  "examples_outside": [
+   "sub-56/nirs/sub-56_task-motorimagery_nirs.snirf"
+  ]
+ },
+ "problems": [
+  "events outside the recording: 4 after end, 0 before start"
+ ],
+ "verdict": "OK",
+ "seconds": 110.0
+}

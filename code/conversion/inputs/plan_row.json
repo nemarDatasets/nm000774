@@ -1,0 +1,18 @@
+{
+ "id": "zenodo_21033498",
+ "cid": "zenodo:21033498",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "39.91",
+ "participants": "57",
+ "format": "snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-NC-4.0",
+ "size_gb": "4.24",
+ "n_files": "1",
+ "bids_compliant": "partial",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/21033498",
+ "title": "The MULtiple PAradigms (MULPA) dataset"
+}

@@ -1,0 +1,13 @@
+{
+ "subjects_expected": 57,
+ "subjects_evidence": "Source is a BIDS release (MULPA_v1.1, 'The MULtiple PAradigm (MULPA) Dataset'): 57 sub-* folders, 450 *_nirs.snirf files; census and plan row both state 57 participants; the converter kept the depositor's sub- labels (subject_rules bids 450 -> 57 subjects).",
+ "coord_system": "MNI152NLin2009aSym",
+ "coord_description": "Template optode positions as given by the source BIDS release (source optodes.tsv lists them as template_x/template_y/template_z with x/y/z n/a; source coordsystem.json: MNI152NLin2009aSym, mm). They equal the positions stored in the source SNIRF probe; individual positions were not measured and nothing was transformed.",
+ "participants_note": [
+  "Source participants.json codes: sex 1 = female, 2 = male; handedness 1 = left, 2 = right, 3 = ambidextrous; head_size in cm (head circumference, equals cap size). The source column gender (identical to sex for all 57 participants) is not carried."
+ ],
+ "known_gaps": [
+  "source per-run events.json files (trial_type Levels, PsychoPy StimulusPresentation) and the root README.md, CHANGES and LICENSE are not carried; see the source release"
+ ],
+ "optodes_from_source": true
+}

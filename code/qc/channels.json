@@ -1,0 +1,513 @@
+{
+ "id": "zenodo_21033498",
+ "qc_version": "qc-1",
+ "n_recordings": 450,
+ "n_read": 450,
+ "channels_per_recording": {
+  "268": 450
+ },
+ "n_subjects": 57,
+ "recordings_per_subject": {
+  "5": 1,
+  "7": 3,
+  "8": 53
+ },
+ "channels_per_subject_max": {
+  "268": 57
+ },
+ "sources_used": {
+  "32": 450
+ },
+ "detectors_used": {
+  "60": 450
+ },
+ "sd_pairs": {
+  "134": 450
+ },
+ "wavelengths": {
+  "760,850": 450
+ },
+ "channel_types_total": {
+  "raw": 120600
+ },
+ "channel_type_sets": {
+  "raw:268": 450
+ },
+ "short_pairs": {
+  "64": 450
+ },
+ "short_how": {
+  "channels.tsv short_channel": 450
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-24/nirs/sub-24_task-emotion_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "low SCI (z=-6.87)"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-motoraction_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "low SCI (z=-5.37)"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-motorimagery_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "low SCI (z=-5.37)"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-motorimageryfreqchange_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "low SCI (z=-5.55)"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-music_run-1_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "low SCI (z=-7.0)"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-music_run-2_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "low SCI (z=-11.66)"
+   ]
+  },
+  {
+   "file": "sub-24/nirs/sub-24_task-restingstate_nirs.snirf",
+   "subject": "24",
+   "why": [
+    "low SCI (z=-6.01)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-emotion_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low SCI (z=-12.27)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-motoraction_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low SCI (z=-15.85)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-motorimagery_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low SCI (z=-14.01)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-motorimageryfreqchange_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low SCI (z=-14.62)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-music_run-1_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low SCI (z=-16.86)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-music_run-2_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low SCI (z=-15.9)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-restingstate_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low SCI (z=-14.79)"
+   ]
+  },
+  {
+   "file": "sub-26/nirs/sub-26_task-visual_nirs.snirf",
+   "subject": "26",
+   "why": [
+    "low SCI (z=-15.19)"
+   ]
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-music_run-1_nirs.snirf",
+   "subject": "28",
+   "why": [
+    "low SCI (z=-4.26)"
+   ]
+  },
+  {
+   "file": "sub-28/nirs/sub-28_task-music_run-2_nirs.snirf",
+   "subject": "28",
+   "why": [
+    "low SCI (z=-3.54)"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-emotion_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "low SCI (z=-6.55)"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-motoraction_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "low SCI (z=-7.95)"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-motorimagery_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "low SCI (z=-7.2)"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-motorimageryfreqchange_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "low SCI (z=-9.03)"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-music_run-1_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "low SCI (z=-8.37)"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-music_run-2_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "low SCI (z=-8.11)"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-restingstate_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "low SCI (z=-6.92)"
+   ]
+  },
+  {
+   "file": "sub-29/nirs/sub-29_task-visual_nirs.snirf",
+   "subject": "29",
+   "why": [
+    "low SCI (z=-7.57)"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-motoraction_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "low SCI (z=-4.65)"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-motorimagery_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "low SCI (z=-5.25)"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-motorimageryfreqchange_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "low SCI (z=-4.37)"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-music_run-1_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "low SCI (z=-7.04)"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-restingstate_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "low SCI (z=-4.03)"
+   ]
+  },
+  {
+   "file": "sub-30/nirs/sub-30_task-visual_nirs.snirf",
+   "subject": "30",
+   "why": [
+    "low SCI (z=-3.93)"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-emotion_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-7.92)"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-motoraction_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-4.79)"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-motorimagery_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-4.49)"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-motorimageryfreqchange_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-9.99)"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-music_run-1_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-6.13)"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-music_run-2_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-7.09)"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-restingstate_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-5.96)"
+   ]
+  },
+  {
+   "file": "sub-33/nirs/sub-33_task-visual_nirs.snirf",
+   "subject": "33",
+   "why": [
+    "low SCI (z=-5.72)"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-emotion_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "low SCI (z=-5.74)"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-motoraction_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "low SCI (z=-3.66)"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-motorimagery_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "low SCI (z=-5.46)"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-motorimageryfreqchange_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "low SCI (z=-4.51)"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-music_run-1_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "low SCI (z=-5.6)"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-music_run-2_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "low SCI (z=-5.72)"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-restingstate_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "low SCI (z=-4.37)"
+   ]
+  },
+  {
+   "file": "sub-39/nirs/sub-39_task-visual_nirs.snirf",
+   "subject": "39",
+   "why": [
+    "low SCI (z=-4.74)"
+   ]
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-emotion_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "low SCI (z=-9.98)"
+   ]
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-motoraction_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "low SCI (z=-6.94)"
+   ]
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-motorimagery_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "low SCI (z=-8.41)"
+   ]
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-motorimageryfreqchange_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "low SCI (z=-9.09)"
+   ]
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-music_run-1_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "low SCI (z=-7.55)"
+   ]
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-music_run-2_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "low SCI (z=-5.92)"
+   ]
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-restingstate_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "low SCI (z=-6.22)"
+   ]
+  },
+  {
+   "file": "sub-41/nirs/sub-41_task-visual_nirs.snirf",
+   "subject": "41",
+   "why": [
+    "low SCI (z=-8.04)"
+   ]
+  },
+  {
+   "file": "sub-44/nirs/sub-44_task-music_run-2_nirs.snirf",
+   "subject": "44",
+   "why": [
+    "signal SD outlier (z=3.78)"
+   ]
+  },
+  {
+   "file": "sub-45/nirs/sub-45_task-music_run-2_nirs.snirf",
+   "subject": "45",
+   "why": [
+    "low SCI (z=-3.67)"
+   ]
+  },
+  {
+   "file": "sub-52/nirs/sub-52_task-music_run-1_nirs.snirf",
+   "subject": "52",
+   "why": [
+    "pct_channels_saturated_gt5=100.0%"
+   ]
+  },
+  {
+   "file": "sub-54/nirs/sub-54_task-emotion_nirs.snirf",
+   "subject": "54",
+   "why": [
+    "pct_channels_saturated_gt5=100.0%"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 59,
+ "outlier_subjects": [
+  {
+   "subject": "24",
+   "z_sci": -6.0,
+   "z_cardiac": 0.42
+  },
+  {
+   "subject": "26",
+   "z_sci": -14.98,
+   "z_cardiac": 0.35
+  },
+  {
+   "subject": "29",
+   "z_sci": -7.76,
+   "z_cardiac": 0.15
+  },
+  {
+   "subject": "30",
+   "z_sci": -4.19,
+   "z_cardiac": -1.79
+  },
+  {
+   "subject": "33",
+   "z_sci": -6.04,
+   "z_cardiac": 0.63
+  },
+  {
+   "subject": "39",
+   "z_sci": -5.09,
+   "z_cardiac": 0.58
+  },
+  {
+   "subject": "41",
+   "z_sci": -7.78,
+   "z_cardiac": -0.02
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 120600,
+  "pct_channels_flat_gt50": 0.0,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.444,
+  "sci_median_of_recordings": 0.97486,
+  "cardiac_frac_median_of_recordings": 0.1574,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}
