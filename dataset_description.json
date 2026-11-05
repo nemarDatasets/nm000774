@@ -1,0 +1,45 @@
+{
+  "Name": "The MULtiple PAradigms (MULPA) dataset (fNIRS)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Sophie Raible",
+    "João Pereira",
+    "Foivos Kotsogiannis",
+    "Bruno Direito",
+    "Teresa Sousa",
+    "Manu da Cunha Seiffert",
+    "Rik Lavicka",
+    "Vendija Skeltona",
+    "Daniëlle Evenblij",
+    "Assunta Ciarlo",
+    "Armin Heinecke",
+    "Jacqueline Gädtke",
+    "Zeus Tipado",
+    "Miguel Castelo-Branco",
+    "Rainer Goebel",
+    "Michael Lührs",
+    "Bettina Sorger"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.23163739",
+    "https://zenodo.org/doi/10.5281/zenodo.21033498",
+    "https://doi.org/10.64898/2026.06.06.728412"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "778b30764e",
+      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.23163739",
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.21033498"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.06.06.728412)."
+}

@@ -1,0 +1,14 @@
+onset	duration	trial_type
+2.78	0.10	Start
+2.78	20.08	Baseline
+22.86	8.02	NegValence_LowArousal
+30.87	8.02	NegValence_LowArousal
+38.89	8.02	NegValence_LowArousal
+46.90	15.00	Baseline
+61.90	8.02	PosValence_LowArousal
+69.92	8.02	PosValence_LowArousal
+77.93	7.94	PosValence_LowArousal
+85.87	15.08	Baseline
+100.95	8.02	PosValence_HighArousal
+108.96	6.19	PosValence_HighArousal
+115.15	0.10	End

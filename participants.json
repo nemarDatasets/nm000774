@@ -1,0 +1,91 @@
+{
+  "participant_id": {
+    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+  },
+  "age": {
+    "Description": "age of the participant",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "biological sex (assigned at birth), self-reported by the participant",
+    "Levels": {
+      "1": "female",
+      "2": "male"
+    }
+  },
+  "handedness": {
+    "Description": "handedness of the participant as reported by the participant",
+    "Levels": {
+      "1": "left",
+      "2": "right",
+      "3": "ambidextrous"
+    }
+  },
+  "head_size": {
+    "Description": "head circumference of the participant (corresponds to cap size used)",
+    "Units": "cm"
+  },
+  "questionnaires_complete": {
+    "Description": "indicator of whether all questionnaires were completed",
+    "Levels": {
+      "true": "all questionnaires were completed",
+      "false": "not all questionnaires were completed"
+    }
+  },
+  "task-emotion_complete": {
+    "Description": "indicator of whether the emotion task was completed (6 task blocks per condition)",
+    "Levels": {
+      "true": "emotion task is complete",
+      "false": "emotion task is incomplete/missing"
+    }
+  },
+  "task-motoraction_complete": {
+    "Description": "indicator of whether the motor action task was completed (9 task blocks)",
+    "Levels": {
+      "true": "motor action task is complete",
+      "false": "motor action task is incomplete/missing"
+    }
+  },
+  "task-motorimagery_complete": {
+    "Description": "indicator of whether the motor imagery task was completed (9 task blocks)",
+    "Levels": {
+      "true": "motor imagery task is complete",
+      "false": "motor imagery task is incomplete/missing"
+    }
+  },
+  "task-motorimageryfreqchange_complete": {
+    "Description": "indicator of whether the motor imagery frequency change task was completed (9 task blocks)",
+    "Levels": {
+      "true": "motor imagery frequency change task is complete",
+      "false": "motor imagery frequency change task is incomplete/missing"
+    }
+  },
+  "task-music_run-1_complete": {
+    "Description": "indicator of whether the music run-1 task was completed (3 task blocks per condition)",
+    "Levels": {
+      "true": "music run-1 task is complete",
+      "false": "music run-1 task is incomplete/missing"
+    }
+  },
+  "task-music_run-2_complete": {
+    "Description": "indicator of whether the music run-2 task was completed (3 task blocks per condition)",
+    "Levels": {
+      "true": "music run-2 task is complete",
+      "false": "music run-2 task is incomplete/missing"
+    }
+  },
+  "task-restingstate_complete": {
+    "Description": "indicator of whether the resting state task was completed (1 run of 5 minutes)",
+    "Levels": {
+      "true": "resting state task is complete",
+      "false": "resting state task is incomplete/missing"
+    }
+  },
+  "task-visual_complete": {
+    "Description": "indicator of whether the visual task was completed (25 trials per condition)",
+    "Levels": {
+      "true": "visual task is complete",
+      "false": "visual task is incomplete/missing"
+    }
+  }
+}

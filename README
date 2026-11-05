@@ -1,0 +1,56 @@
+# The MULtiple PAradigms (MULPA) dataset (fNIRS)
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+Overview This dataset was first described in “All signals considered: Data quality partially explains inter-individual task differences in a large, open fNIRS dataset” (Raible and Pereira et al., 2026; https://doi.org/10.64898/2026-06.728412) and contains raw continuous-wave functional [...]
+
+## Source
+
+- Repository: zenodo (zenodo:21033498)
+- Dataset DOI: https://doi.org/10.5281/zenodo.23163739
+- URL: https://zenodo.org/doi/10.5281/zenodo.21033498
+- Creators (repository metadata): Raible, Sophie; Pereira, João; Kotsogiannis, Foivos; Direito, Bruno; Sousa, Teresa; da Cunha Seiffert, Manuela; Lavicka, Rik; Skeltona, Vendija; Evenblij, Daniëlle; Ciarlo, Assunta; Heinecke, Armin; Gädtke, Jacqueline (+7)
+- Publication year: 2026
+- Licence stated by the source: CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/legalcode)
+- Associated paper: doi:10.64898/2026.06.06.728412 (All signals considered: Data quality partially explains inter-individual task differences in a large, open fNIRS dataset) [paper link (confirmed, repo;title)]
+
+## Contents of this copy
+
+- Recordings converted: 450 of 450 selected (snirf files in the release); subjects: 57; total duration: 40.006 h.
+- fNIRS recording files found by the census, by format: {'snirf': 450}. Only the snirf files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'png': 16, 'wav': 10, 'csv': 9, 'psyexp': 7, 'xlsx': 5, 'py': 4, '': 2, 'html': 2, 'flow': 1, 'jpeg': 1, 'js': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual.
+- Device (census): NIRx.
+- Wavelengths (census, nm): 760; 850.
+- Signal type: channels.tsv type/units/status of 450 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+
+## Participants
+
+- participants.tsv lists the 57 converted subjects. Columns age, sex, handedness, head_size, questionnaires_complete, task-emotion_complete, task-motoraction_complete, task-motorimagery_complete, task-motorimageryfreqchange_complete, task-music_run-1_complete, task-music_run-2_complete, task-restingstate_complete, task-visual_complete come from the source participants.tsv or the recording file headers (57 subjects).
+- Source participants.json codes: sex 1 = female, 2 = male; handedness 1 = left, 2 = right, 3 = ambidextrous; head_size in cm (head circumference, equals cap size). The source column gender (identical to sex for all 57 participants) is not carried.
+
+## Conversion
+
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
+- 450 of 450 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+
+## Optode positions
+
+- optodes.tsv and coordsystem.json are copied from the source BIDS sidecars (coordinate system and units as stated there). The probe positions inside the SNIRF files are in another frame and are left as released; use the BIDS sidecars for the positions.
+- Census position class: (a) MNI / template 3D.
+
+## Events
+
+- 12855 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- For 450 runs the source BIDS events.tsv was copied as is (it is the curated event list).
+- Condition labels found by the census (in the release files; not necessarily in events.tsv): Baseline; Control; Non-Threatening; Threatening; Start; End; MotorAction; MentalImageryFreqChange; MentalImagery; NegValence_LowArousal; NegValence_HighArousal; PosValence_HighArousal.
+
+## Known gaps
+
+- source per-run events.json files (trial_type Levels, PsychoPy StimulusPresentation) and the root README.md, CHANGES and LICENSE are not carried; see the source release.
+

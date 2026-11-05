@@ -1,0 +1,16 @@
+onset	duration	trial_type
+2.46	0.10	Start
+2.46	20.08	Baseline
+22.54	1.59	Neutral-Happy
+24.13	15.00	Baseline
+39.12	2.14	Neutral-Sad
+41.27	15.95	Baseline
+57.22	2.06	Neutral-Neutral
+59.28	16.98	Baseline
+76.26	2.14	Neutral-Neutral
+78.41	15.95	Baseline
+94.36	2.22	Neutral-Sad
+96.58	16.03	Baseline
+112.61	2.14	Neutral-Neutral
+114.75	6.82	Baseline
+121.58	0.10	End

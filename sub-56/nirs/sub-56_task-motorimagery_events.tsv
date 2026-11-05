@@ -1,0 +1,15 @@
+onset	duration	trial_type
+30.95	0.10	Start
+30.95	20.00	Baseline
+50.95	16.03	MentalImagery
+66.98	18.01	Baseline
+84.99	16.03	MentalImagery
+101.03	15.95	Baseline
+116.98	16.03	MentalImagery
+133.01	18.01	Baseline
+151.02	2.54	MentalImagery
+153.56	13.41	End
+166.97	16.98	Baseline
+183.96	16.03	MentalImagery
+199.99	18.01	Baseline
+218.00	10.00	MentalImagery
