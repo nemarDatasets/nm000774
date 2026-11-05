@@ -1,3 +1,9 @@
+1.0.2
+  - sourcedata/zenodo_21033498/ unchanged (0 files).
+  - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
+  - Name changed to "fNIRS across multiple paradigms in adults (Raible et al. 2026)" (was "The MULtiple PAradigms (MULPA) dataset (fNIRS)").
+  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (0 files, 0 bytes; 1 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 778b30764e, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

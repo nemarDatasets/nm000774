@@ -1,4 +1,4 @@
-# The MULtiple PAradigms (MULPA) dataset (fNIRS)
+# fNIRS across multiple paradigms in adults (Raible et al. 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -54,9 +54,10 @@ Overview This dataset was first described in “All signals considered: Data qua
 
 - source per-run events.json files (trial_type Levels, PsychoPy StimulusPresentation) and the root README.md, CHANGES and LICENSE are not carried; see the source release.
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.2)
 
 - sourcedata/zenodo_21033498/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (events outside the recording: 4 after end, 0 before start); channel layout CONSISTENT, 59 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.64898/2026.06.06.728412

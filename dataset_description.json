@@ -1,5 +1,5 @@
 {
-  "Name": "The MULtiple PAradigms (MULPA) dataset (fNIRS)",
+  "Name": "fNIRS across multiple paradigms in adults (Raible et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
