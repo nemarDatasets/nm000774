@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS across multiple paradigms in adults (Raible et al. 2026)",
-  "description": "A multi-paradigm continuous-wave functional near-infrared spectroscopy (fNIRS) dataset recorded in 57 adults with a NIRx system at 760 and 850 nm. It comprises 450 SNIRF recordings (about 40 hours) covering emotion, motor action, motor imagery, motor imagery with frequency change, music, visual, and resting-state tasks. This BIDS-NIRS copy accompanies a study of how data quality explains inter-individual task differences in a large, open fNIRS dataset.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx device at wavelengths of 760 and 850 nm across seven task paradigms, with optode positions given in an MNI/template coordinate system. Original recordings in SNIRF format were converted to BIDS-NIRS without filtering, resampling, or cropping, and events were taken from the source events.tsv files.",
+  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 adult participants across seven paradigms: emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state, and visual stimulation. Data were acquired with two cascaded NIRSport2 systems (760 and 850 nm, 12.6 Hz) with near-whole-head coverage and short-separation channels. It comprises 450 SNIRF recordings (about 40 hours) in BIDS-NIRS format, a converted copy of the MULPA release, and supports studies of inter-individual task differences and data quality in fNIRS.",
+  "methods_description": "Recordings were acquired with two cascaded NIRSport2 devices (32 sources, long and short-separation detectors, wavelengths 760 and 850 nm, 12.6 Hz sampling) using a cap with near-whole-head coverage. Participants completed emotion, motor action, motor imagery, motor imagery frequency change, music, resting-state and visual tasks. Stimulus presentation used PsychoPy. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -103,10 +103,10 @@
       "term": "emotion"
     },
     {
-      "term": "music"
+      "term": "resting state"
     },
     {
-      "term": "resting state"
+      "term": "short-separation channels"
     },
     {
       "term": "data quality"
@@ -157,5 +157,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "8c77e432ae5c3f3a667762db025dc40c05ae1ffee02529995ab8526883d5c82a"
+  "source_hash": "f9bb2eea59fb6958adb4e1510690ee2b058207084ace4639c3a6d258b6f75799"
 }
