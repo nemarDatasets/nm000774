@@ -41,5 +41,9 @@
       "URL": "https://zenodo.org/doi/10.5281/zenodo.21033498"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.06.06.728412)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.06.06.728412).",
+  "EthicsApprovals": [
+    "Ethical approval for data collection was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022).",
+    "Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022)"
+  ]
 }

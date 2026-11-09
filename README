@@ -61,3 +61,21 @@ Overview This dataset was first described in “All signals considered: Data qua
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (events outside the recording: 4 after end, 0 before start); channel layout CONSISTENT, 59 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.64898/2026.06.06.728412
+
+## Paper and verification
+
+- Repository record: Raible, Sophie (first author) (2026). The MULtiple PAradigms (MULPA) dataset. https://doi.org/10.5281/zenodo.23163739
+- Association with this dataset: no-paper (data statement: Zenodo record of the MULPA dataset (this release), described by the bioRxiv preprint / deposit ReferencesAndLinks doi:10.5281/zenodo.23163739, z [...]; N: 57 participants / deposit 57 sub-* folders; task: emotion, visual, motoraction, motorimagery, motorimageryfreqchange, music, restingstate / deposit same 7 task labels; device: two cascaded NIRSport2, 32 sources, 28 + 32 short detectors, 12.6 Hz / deposit NIRSport2, 32 src, 60 det, 268 channels (134 pairs, 64 short rows), 12.60 [...]; authors: Raible S., Pereira J., ... Sorger B. (Maastricht University) / deposit same author list).
+- Checked against this deposit at commit 711d7b22a9e0 (facts-lane match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Copy in this deposit: sourcedata/paper/10.5281_zenodo.23163739.txt (CC-BY-NC; see sourcedata/paper/LICENSE.txt).
+- Agrees (7): device.make (NIRx); device.model (NIRSport2); device.wavelengths_nm (760, 850); device.sampling_rate_hz (12.6); placement.n_sources (32); device.short_separation (yes); participants.n (57).
+- Filled in from the repository record (1): EthicsApprovals = Ethical approval for data collection was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastr [...] in dataset_description.json (doi:10.5281/zenodo.23163739, record > description (Abstract), paragraph 24).
+- Stated by the repository record, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (2): placement.holder (cap (near-whole-head coverage)); placement.regions (near-whole-head coverage).
+- Disagrees (3): placement.n_detectors: deposit 60, repository record 28; placement.n_channels: deposit 134, repository record 102; device.n_short: deposit 64, repository record 32. The data were kept; see Known issues.
+- Ethics (repository record): "Ethical approval for data collection was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022)." "Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022)" (doi:10.5281/zenodo.23163739, record > description (Abstract), paragraph 24).
+
+## Known issues
+
+- Paper/report check, placement.n_detectors: the repository record states 28 (doi:10.5281/zenodo.23163739, record > description (Abstract), paragraph 8); the deposited data show 60 (match note: 28 long-distance detectors plus 32 short-distance detectors (60 detector optodes in total)). The data were kept as released (raw data are the reference).
+- Paper/report check, placement.n_channels: the repository record states 102 (doi:10.5281/zenodo.23163739, record > description (Abstract), paragraph 8); the deposited data show 134 (match note: 102 long + 32 short = 134 channels). The data were kept as released (raw data are the reference).
+- Paper/report check, device.n_short: the repository record states 32 (doi:10.5281/zenodo.23163739, record > description (Abstract), paragraph 8); the deposited data show 64. The data were kept as released (raw data are the reference).

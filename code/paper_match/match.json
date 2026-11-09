@@ -1,0 +1,283 @@
+{
+ "nm": "nm000774",
+ "written_utc": "2026-11-08T16:53:55Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000774",
+  "branch": "main",
+  "sha": "711d7b22a9e075c72f9e4bd76fe1011cb62e039f",
+  "commit_date": "2026-11-05T19:00:21+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:24:36Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 9,
+  "doi": "10.5281/zenodo.23163739",
+  "title": "The MULtiple PAradigms (MULPA) dataset",
+  "source_kind": "repository record (DataCite / repository API)",
+  "source_url": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739",
+  "indexed_text": "text/nm000774__9.txt",
+  "kind": "repository-record",
+  "first_author": "Raible, Sophie",
+  "year": 2026,
+  "licence_of_this_copy": "https://creativecommons.org/licenses/by-nc/4.0/legalcode",
+  "plain_text": "text/nm000774.txt",
+  "meta": "text/nm000774.meta.json"
+ },
+ "association": {
+  "verdict": "no-paper",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "Zenodo record of the MULPA dataset (this release), described by the bioRxiv preprint",
+    "deposit": "ReferencesAndLinks doi:10.5281/zenodo.23163739, zenodo 21033498 and doi:10.64898/2026.06.06.728412",
+    "quote": "This dataset was first described in “All signals considered: Data quality partially explains inter-individual task differences in a large, open fNIRS dataset”",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 5 of text/nm000774__9.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "57 participants",
+    "deposit": "57 sub-* folders",
+    "quote": "as well as extensive physiological measurements, for N = 57 participants",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 5 of text/nm000774__9.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "emotion, visual, motoraction, motorimagery, motorimageryfreqchange, music, restingstate",
+    "deposit": "same 7 task labels",
+    "quote": "The study includes multiple perceptual, affective, motor, imagery, music, and resting-state tasks.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 5 of text/nm000774__9.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "two cascaded NIRSport2, 32 sources, 28 + 32 short detectors, 12.6 Hz",
+    "deposit": "NIRSport2, 32 src, 60 det, 268 channels (134 pairs, 64 short rows), 12.6008 Hz",
+    "quote": "fNIRS data were acquired using two cascaded NIRx NIRSport2 systems and Aurora 2023.9.3 (NIRx Medical Technologies, Berlin, Germany).",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Raible S., Pereira J., ... Sorger B. (Maastricht University)",
+    "deposit": "same author list"
+   },
+   {
+    "what": "dates",
+    "paper": "2026",
+    "deposit": "Zenodo v1.1 2026"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": {
+    "value": "NIRx Medizintechnik GmbH",
+    "file": "sub-01/nirs/sub-01_task-emotion_nirs.json (Manufacturer; 1 distinct value(s) over 450 sidecars)"
+   },
+   "paper": {
+    "value": "NIRx",
+    "quote": "fNIRS data were acquired using two cascaded NIRx NIRSport2 systems and Aurora 2023.9.3 (NIRx Medical Technologies, Berlin, Germany).",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.model",
+   "deposit": {
+    "value": "NIRSport2",
+    "file": "sub-01/nirs/sub-01_task-emotion_nirs.json (ManufacturersModelName; 1 distinct value(s) over 450 sidecars)"
+   },
+   "paper": {
+    "value": "NIRSport2",
+    "quote": "fNIRS data were acquired using two cascaded NIRx NIRSport2 systems",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "agree",
+   "note": "two cascaded NIRSport2 systems, Aurora 2023.9.3"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     760,
+     850
+    ],
+    "file": "sub-01/nirs/sub-01_task-emotion_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     760,
+     850
+    ],
+    "quote": "Thirty-two light-emitting diode (LED) sources (λ1 = 760 nm; λ2 = 850 nm)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 12.6008,
+    "file": "sub-01/nirs/sub-01_task-emotion_nirs.json (SamplingFrequency; 1 distinct value(s) over 450 sidecars)"
+   },
+   "paper": {
+    "value": 12.6,
+    "quote": "Data were sampled at 12.6 Hz.",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_sources",
+   "deposit": {
+    "value": 32,
+    "file": "sub-01/nirs/sub-01_task-emotion_nirs.json (NIRSSourceOptodeCount; 1 distinct value(s) over 450 sidecars)"
+   },
+   "paper": {
+    "value": 32,
+    "quote": "Thirty-two light-emitting diode (LED) sources (λ1 = 760 nm; λ2 = 850 nm), 28 silicon photodiode (SiPD) detectors, and 32 short-distance detectors were placed on the cap",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.n_detectors",
+   "deposit": {
+    "value": 60,
+    "file": "sub-01/nirs/sub-01_task-emotion_nirs.json (NIRSDetectorOptodeCount; 1 distinct value(s) over 450 sidecars)"
+   },
+   "paper": {
+    "value": 28,
+    "quote": "28 silicon photodiode (SiPD) detectors, and 32 short-distance detectors were placed on the cap with near-whole-head coverage",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "disagree",
+   "note": "28 long-distance detectors plus 32 short-distance detectors (60 detector optodes in total)"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 134,
+    "file": "sub-01/nirs/sub-01_task-emotion_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 102,
+    "quote": "This configuration resulted in 102 regular and 32 short-separation channels (134 channels in total).",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "disagree",
+   "note": "102 long + 32 short = 134 channels"
+  },
+  {
+   "fact": "placement.holder",
+   "deposit": null,
+   "paper": {
+    "value": "cap (near-whole-head coverage)",
+    "quote": "were placed on the cap with near-whole-head coverage",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "near-whole-head coverage"
+    ],
+    "quote": "were placed on the cap with near-whole-head coverage",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.short_separation",
+   "deposit": {
+    "value": "yes",
+    "file": "sub-01/nirs/sub-01_task-emotion_nirs.json (ShortChannelCount; 1 distinct value(s) over 450 sidecars)"
+   },
+   "paper": {
+    "value": "yes",
+    "quote": "This configuration resulted in 102 regular and 32 short-separation channels (134 channels in total).",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.n_short",
+   "deposit": {
+    "value": 64,
+    "file": "sub-01/nirs/sub-01_task-emotion_nirs.json (ShortChannelCount; 1 distinct value(s) over 450 sidecars)"
+   },
+   "paper": {
+    "value": 32,
+    "quote": "This configuration resulted in 102 regular and 32 short-separation channels (134 channels in total).",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 8 of text/nm000774__9.txt]"
+   },
+   "verdict": "disagree"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 57,
+    "file": "sub-* folders (57); participants.tsv rows 57"
+   },
+   "paper": {
+    "value": 57,
+    "quote": "as well as extensive physiological measurements, for N = 57 participants",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 5 of text/nm000774__9.txt]"
+   },
+   "verdict": "agree",
+   "note": "the first 22 participants meet the record's data-quality and completeness criteria"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands",
+   "quote": "Ethical approval for data collection was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022).",
+   "location": "record > description (Abstract)",
+   "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 24 of text/nm000774__9.txt]"
+  },
+  "protocol_number": {
+   "value": "ERCPN-255_99_07_2022",
+   "quote": "Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022)",
+   "location": "record > description (Abstract)",
+   "source": "https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 [repository record (DataCite / repository API); paper doi:10.5281/zenodo.23163739; record > description (Abstract), paragraph 24 of text/nm000774__9.txt]"
+  },
+  "consent": null
+ },
+ "name_check": {
+  "name": "fNIRS across multiple paradigms in adults (Raible et al. 2026)",
+  "mismatches": [],
+  "note": "no paper matched; name not checked automatically"
+ },
+ "_paperenrich": {
+  "written_by": "paperenrich writer lane (subagent 9150a19c)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [],
+  "copy_licence": "CC-BY-NC",
+  "quotes": "as matched",
+  "NIRSPlacementScheme_rule": {
+   "class": "none",
+   "why": "no placement facts"
+  },
+  "cap_rule": "no cap manufacturer/model named"
+ }
+}
