@@ -1,0 +1,2 @@
+montage_id	tier	heuristic	method	n_recordings	hours	n_sources	n_detectors	n_channels	n_pairs	n_short_channels	sd_median_mm	fit_rms_mm	channels_table	representative_recording	state
+m1a1b3967775534b2	T1	no	MNI152NLin2009aSym coordinates used as reported (identity; no MNI152->MNI305 or Talairach->MNI correction)	450	40.0048	32	60	268	134	64	33.66	n/a	montages/m1a1b3967775534b2_channels.tsv	sub-36/nirs/sub-36_task-emotion_nirs.snirf	ok
