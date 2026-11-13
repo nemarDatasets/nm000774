@@ -2,7 +2,7 @@
 
 - Repository record: Raible, Sophie (first author) (2026). The MULtiple PAradigms (MULPA) dataset. https://doi.org/10.5281/zenodo.23163739
 - Association: no-paper (data statement: Zenodo record of the MULPA dataset (this release), described by the bioRxiv preprint / deposit ReferencesAndLinks doi:10.5281/zenodo.23163739, z [...]; N: 57 participants / deposit 57 sub-* folders; task: emotion, visual, motoraction, motorimagery, motorimageryfreqchange, music, restingstate / deposit same 7 task labels; device: two cascaded NIRSport2, 32 sources, 28 + 32 short detectors, 12.6 Hz / deposit NIRSport2, 32 src, 60 det, 268 channels (134 pairs, 64 short rows), 12.60 [...]; authors: Raible S., Pereira J., ... Sorger B. (Maastricht University) / deposit same author list).
-- Match made by the facts lane against commit 711d7b22a9e075c72f9e4bd76fe1011cb62e039f; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 711d7b22a9e0 of this dataset.
 - Licence of the copy used: CC-BY-NC.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
