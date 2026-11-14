@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS across multiple paradigms in adults (Raible et al. 2026)",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 adult participants across seven paradigms: emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state, and visual stimulation. Data were acquired with two cascaded NIRSport2 systems (760 and 850 nm, 12.6 Hz) with near-whole-head coverage and short-separation channels. It comprises 450 SNIRF recordings (about 40 hours) in BIDS-NIRS format, a converted copy of the MULPA release, and supports studies of inter-individual task differences and data quality in fNIRS.",
-  "methods_description": "Recordings were acquired with two cascaded NIRSport2 devices (32 sources, long and short-separation detectors, wavelengths 760 and 850 nm, 12.6 Hz sampling) using a cap with near-whole-head coverage. Participants completed emotion, motor action, motor imagery, motor imagery frequency change, music, resting-state and visual tasks. Stimulus presentation used PsychoPy. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
+  "title": "fNIRS, ECG, EDA, PPG, respiration and motion during rest and several tasks in adults (Raible et al. 2026)",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 adults during resting state and several tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, and music. Recordings were acquired with two cascaded NIRSport2 systems (760 and 850 nm, 12.6 Hz) with short-separation channels and a near-whole-head cap. Auxiliary physiological and motion signals (ECG, EDA, PPG, respiration) are also included. This copy is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release.",
+  "methods_description": "Data were recorded with two cascaded NIRSport2 devices (32 sources, long and short-separation detectors) at 760 and 850 nm with a sampling rate of 12.6 Hz. Recordings covered resting state and six task paradigms. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University. The recordings were converted to BIDS-NIRS without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,24 +92,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-Infrared Spectroscopy"
     },
     {
       "term": "motor imagery"
     },
     {
-      "term": "emotion"
-    },
-    {
       "term": "resting state"
     },
     {
-      "term": "short-separation channels"
+      "term": "data quality"
     },
     {
-      "term": "data quality"
+      "term": "physiological signals"
+    },
+    {
+      "term": "emotion"
     }
   ],
   "related_identifiers": [
@@ -157,5 +155,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "f9bb2eea59fb6958adb4e1510690ee2b058207084ace4639c3a6d258b6f75799"
+  "source_hash": "47e657f7778fe45a8893a5f5e6729b2c5ef0ac17e4e23358ff65ce98972d970f"
 }
