@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS across multiple paradigms in adults (Raible et al. 2026)",
+  "Name": "fNIRS, ECG, EDA, PPG, respiration and motion during rest and several tasks in adults (Raible et al. 2026)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
@@ -31,7 +31,7 @@
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "778b30764e",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets/nm000774/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
   ],
