@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, ECG, EDA, PPG, respiration and motion during rest and several tasks in adults (Raible et al. 2026)",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 adults during resting state and several tasks (emotion, motor action, motor imagery, motor imagery with frequency change, music, visual). Recordings were made with two cascaded NIRSport2 systems with short-separation channels and near-whole-head coverage, and they are accompanied by auxiliary physiological and motion signals including ECG, EDA, PPG and respiration. This copy is converted to BIDS-NIRS in SNIRF format and includes 450 recordings totalling about 40 hours.",
-  "methods_description": "fNIRS data were acquired with two cascaded NIRSport2 devices (NIRx) with 32 sources and short-separation detectors, at 760 and 850 nm and a 12.6 Hz sampling rate, using a cap with near-whole-head coverage. Participants completed resting-state, emotion, motor action, motor imagery, motor imagery frequency change, music and visual tasks. Auxiliary physiological signals were recorded alongside the fNIRS data. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
+  "description": "This dataset contains continuous-wave fNIRS recordings, with simultaneous ECG, electrodermal activity, PPG, respiration and motion signals, from 57 adults. Data were acquired at rest and during several tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, and music. It is the BIDS-NIRS (SNIRF) copy of the MULPA (MULtiple PAradigms) dataset, intended to support studies of data quality and inter-individual task differences.",
+  "methods_description": "Recordings were made with two cascaded NIRx NIRSport2 systems (32 sources, long and short-separation detectors, wavelengths 760 and 850 nm, 12.6 Hz sampling) using a cap with near-whole-head coverage. Seven task labels were recorded across 450 runs (about 40 h in total). SNIRF files were converted to BIDS without filtering, resampling or cropping.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,7 +92,12 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "short-separation channels"
     },
     {
       "term": "resting state"
@@ -101,13 +106,22 @@
       "term": "motor imagery"
     },
     {
-      "term": "short-separation channels"
-    },
-    {
       "term": "physiological signals"
     },
     {
       "term": "data quality"
+    },
+    {
+      "term": "ECG"
+    },
+    {
+      "term": "electrodermal activity"
+    },
+    {
+      "term": "emotion"
+    },
+    {
+      "term": "music"
     }
   ],
   "related_identifiers": [
@@ -119,7 +133,7 @@
     {
       "identifier": "10.64898/2026.06.06.728412",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm000774",
@@ -155,5 +169,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "a6db3dc6af04cb12648dd53de9b3abc762bc0fcc8f5b38a8fb9a325fc818f8cb"
+  "source_hash": "801e1c653b9844d7df8c5e72dee39eaafafd25fbbee4827dfef68d141555b6ea"
 }
