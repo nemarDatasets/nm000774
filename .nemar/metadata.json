@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS, ECG, EDA, PPG, respiration and motion during rest and several tasks in adults (Raible et al. 2026)",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 adults during resting state and several tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, and music. Recordings were acquired with two cascaded NIRSport2 systems (760 and 850 nm, 12.6 Hz) with short-separation channels and a near-whole-head cap. Auxiliary physiological and motion signals (ECG, EDA, PPG, respiration) are also included. This copy is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release.",
-  "methods_description": "Data were recorded with two cascaded NIRSport2 devices (32 sources, long and short-separation detectors) at 760 and 850 nm with a sampling rate of 12.6 Hz. Recordings covered resting state and six task paradigms. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University. The recordings were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 adults during resting state and several tasks (emotion, motor action, motor imagery, motor imagery with frequency change, music, visual). Recordings were made with two cascaded NIRSport2 systems with short-separation channels and near-whole-head coverage, and they are accompanied by auxiliary physiological and motion signals including ECG, EDA, PPG and respiration. This copy is converted to BIDS-NIRS in SNIRF format and includes 450 recordings totalling about 40 hours.",
+  "methods_description": "fNIRS data were acquired with two cascaded NIRSport2 devices (NIRx) with 32 sources and short-separation detectors, at 760 and 850 nm and a 12.6 Hz sampling rate, using a cap with near-whole-head coverage. Participants completed resting-state, emotion, motor action, motor imagery, motor imagery frequency change, music and visual tasks. Auxiliary physiological signals were recorded alongside the fNIRS data. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,22 +92,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "Near-Infrared Spectroscopy"
-    },
-    {
-      "term": "motor imagery"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "data quality"
+      "term": "motor imagery"
+    },
+    {
+      "term": "short-separation channels"
     },
     {
       "term": "physiological signals"
     },
     {
-      "term": "emotion"
+      "term": "data quality"
     }
   ],
   "related_identifiers": [
@@ -155,5 +155,5 @@
     ".tsv",
     ".txt"
   ],
-  "source_hash": "47e657f7778fe45a8893a5f5e6729b2c5ef0ac17e4e23358ff65ce98972d970f"
+  "source_hash": "a6db3dc6af04cb12648dd53de9b3abc762bc0fcc8f5b38a8fb9a325fc818f8cb"
 }
