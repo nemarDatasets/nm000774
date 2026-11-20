@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS, ECG, EDA, PPG, respiration and motion during rest and several tasks in adults (Raible et al. 2026)",
+  "Name": "The MULtiple PAradigms (MULPA) dataset (fNIRS)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
