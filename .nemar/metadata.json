@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "fNIRS, ECG, EDA, PPG, respiration and motion during rest and several tasks in adults (Raible et al. 2026)",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 adults, acquired with two cascaded NIRSport2 systems (760 and 850 nm, 12.6 Hz, short-separation channels). Auxiliary physiological signals (ECG, EDA, PPG, respiration) and motion data were recorded alongside. Participants completed resting state and several task paradigms: emotion, visual, motor action, motor imagery, motor imagery with frequency change, and music. This copy is converted to BIDS-NIRS (SNIRF) and totals 450 recordings (about 40 hours).",
-  "methods_description": "Recordings were acquired with two cascaded NIRx NIRSport2 devices (32 sources, 28 plus 32 short detectors, wavelengths 760 and 850 nm, 12.6 Hz sampling) using a cap with near-whole-head coverage. Seven task labels were recorded, with events presented via PsychoPy. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
+  "title": "The MULtiple PAradigms (MULPA) dataset (fNIRS)",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 adults acquired with a NIRSport2 system (760 and 850 nm, 12.6 Hz, short-separation channels). Recordings cover resting state and several tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, and music. Auxiliary physiological signals (ECG, EDA, PPG, respiration, motion) were also recorded. This BIDS-NIRS (SNIRF) copy supports analyses of inter-individual task differences and data quality in a large open fNIRS dataset.",
+  "methods_description": "Data were recorded with two cascaded NIRSport2 devices (NIRx) with 32 sources, 28 plus 32 short-distance detectors and near-whole-head cap coverage, at 760 and 850 nm and a sampling rate of 12.6 Hz. Participants performed seven task paradigms and resting state, with events logged during stimulus presentation. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,24 +92,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "resting state"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "motor imagery"
     },
     {
+      "term": "resting state"
+    },
+    {
       "term": "emotion"
     },
     {
-      "term": "physiological signals"
+      "term": "data quality"
     },
     {
-      "term": "data quality"
+      "term": "multi-paradigm"
     }
   ],
   "related_identifiers": [
@@ -155,7 +153,8 @@
     ".sh",
     ".snirf",
     ".tsv",
-    ".txt"
+    ".txt",
+    ".yml"
   ],
-  "source_hash": "09cd861d009e629264cccd8dc48536b621baa636d95029dbecec7f09bde0b24c"
+  "source_hash": "62c167bedc831be660fa0e5720b3f855658a8fff74efc4869ededdcb7be6cb8d"
 }
