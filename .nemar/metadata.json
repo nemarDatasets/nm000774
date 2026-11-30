@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset (fNIRS)",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 adults during resting state and several tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, and music. Data were acquired with two cascaded NIRx NIRSport2 systems (760 and 850 nm, 12.6 Hz) with short-separation detectors and near-whole-head coverage, together with auxiliary physiological signals. This BIDS-NIRS copy in SNIRF format holds 450 recordings, about 40 hours in total, and supports studies of inter-individual task differences and data quality in fNIRS.",
-  "methods_description": "Data were recorded with two cascaded NIRx NIRSport2 devices with 32 sources and short-separation detectors, using wavelengths of 760 and 850 nm at a 12.6 Hz sampling rate. Participants performed seven tasks (emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, resting state). Ethical approval was granted by the Maastricht University Ethics Review Committee Psychology and Neuroscience.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 participants across seven tasks: emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state and visual stimulation. Data were acquired with cascaded NIRSport2 systems (760 and 850 nm, 12.6 Hz) with short-separation channels. This copy is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release, comprising 450 recordings and about 40 hours of data.",
+  "methods_description": "Recordings were acquired with two cascaded NIRx NIRSport2 devices with 32 sources, and standard and short-separation detectors, at 760 and 850 nm and a 12.6 Hz sampling rate, using a cap with near-whole-head coverage. Participants completed seven tasks (emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state, visual). The SNIRF files were converted to BIDS without filtering, resampling or cropping.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,22 +92,22 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "multiple paradigms"
     },
     {
       "term": "motor imagery"
     },
     {
-      "term": "resting state"
-    },
-    {
       "term": "emotion"
     },
     {
-      "term": "data quality"
+      "term": "resting state"
     },
     {
-      "term": "short-separation channels"
+      "term": "data quality"
     }
   ],
   "related_identifiers": [
@@ -156,5 +156,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bd9db422072eecccf6dcf4e3c85e5d0581c1f3c7d299ced12d2df8a76e5ca36f"
+  "source_hash": "0bff58f5231c93e2e1fef19b26f5b95d4fdb526b3628a8e77d2ef525ef98f3a2"
 }
