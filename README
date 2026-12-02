@@ -1,10 +1,15 @@
-# The MULtiple PAradigms (MULPA) dataset (fNIRS)
+# The MULtiple PAradigms (MULPA) dataset
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
 Overview This dataset was first described in “All signals considered: Data quality partially explains inter-individual task differences in a large, open fNIRS dataset” (Raible and Pereira et al., 2026; https://doi.org/10.64898/2026-06.728412) and contains raw continuous-wave functional [...]
+
+
+## Citation and contact
+
+Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, Manu da Cunha Seiffert, Rik Lavicka, Vendija Skeltona, Daniëlle Evenblij, Assunta Ciarlo, Armin Heinecke, Jacqueline Gädtke, Zeus Tipado, Miguel Castelo-Branco, Rainer Goebel, Michael Lührs, Bettina Sorger. "The MULtiple PAradigms (MULPA) dataset". https://zenodo.org/doi/10.5281/zenodo.21033498. This deposit is a signal-identical BIDS conversion of that release.
 
 ## Source
 
@@ -15,6 +20,17 @@ Overview This dataset was first described in “All signals considered: Data qua
 - Publication year: 2026
 - Licence stated by the source: CC-BY-NC-4.0 (https://creativecommons.org/licenses/by-nc/4.0/legalcode)
 - Associated paper: doi:10.64898/2026.06.06.728412 (All signals considered: Data quality partially explains inter-individual task differences in a large, open fNIRS dataset) [paper link (confirmed, repo;title)]
+
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-NC-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: Ethical approval for data collection was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022); Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022).
+
+
+## At a glance
+
+- 57 participant(s); 450 SNIRF recording(s); task(s): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 12.6008 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 

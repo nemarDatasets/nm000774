@@ -1,5 +1,5 @@
 {
-  "Name": "The MULtiple PAradigms (MULPA) dataset (fNIRS)",
+  "Name": "The MULtiple PAradigms (MULPA) dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
@@ -37,7 +37,7 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "doi:10.5281/zenodo.23163739",
+      "DOI": "10.5281/zenodo.23163739",
       "URL": "https://zenodo.org/doi/10.5281/zenodo.21033498"
     }
   ],
@@ -46,5 +46,5 @@
     "Ethical approval for data collection was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022).",
     "Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022)"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
