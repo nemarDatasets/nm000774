@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "The MULtiple PAradigms (MULPA) dataset (fNIRS)",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 participants across seven tasks: emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state and visual stimulation. Data were acquired with cascaded NIRSport2 systems (760 and 850 nm, 12.6 Hz) with short-separation channels. This copy is a BIDS-NIRS (SNIRF) conversion of the public Zenodo release, comprising 450 recordings and about 40 hours of data.",
-  "methods_description": "Recordings were acquired with two cascaded NIRx NIRSport2 devices with 32 sources, and standard and short-separation detectors, at 760 and 850 nm and a 12.6 Hz sampling rate, using a cap with near-whole-head coverage. Participants completed seven tasks (emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state, visual). The SNIRF files were converted to BIDS without filtering, resampling or cropping.",
+  "title": "The MULtiple PAradigms (MULPA) dataset",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired with two cascaded NIRSport2 systems (760 and 850 nm, about 12.6 Hz) and comprise 450 SNIRF recordings totalling roughly 40 hours. This copy is a signal-identical BIDS-NIRS conversion of the public Zenodo release, with events and optode positions included.",
+  "methods_description": "Recordings were acquired with two cascaded NIRx NIRSport2 systems (32 sources, 28 + 32 short-separation detectors, 268 channels) at about 12.6 Hz with wavelengths of 760 and 850 nm. Participants completed seven tasks, and stimuli were presented with PsychoPy. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,7 +92,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "near-infrared spectroscopy"
     },
     {
       "term": "multiple paradigms"
@@ -104,10 +104,10 @@
       "term": "emotion"
     },
     {
-      "term": "resting state"
+      "term": "data quality"
     },
     {
-      "term": "data quality"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -148,7 +148,6 @@
   "formats": [
     ".json",
     ".md",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -156,5 +155,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0bff58f5231c93e2e1fef19b26f5b95d4fdb526b3628a8e77d2ef525ef98f3a2"
+  "source_hash": "c4fae0ea4fd1dbad1ff8df72b81e935ec4cecd4ed2ea6d82d649aa894ead76e6"
 }
