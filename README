@@ -9,7 +9,7 @@ Overview This dataset was first described in “All signals considered: Data qua
 
 ## Citation and contact
 
-Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, Manu da Cunha Seiffert, Rik Lavicka, Vendija Skeltona, Daniëlle Evenblij, Assunta Ciarlo, Armin Heinecke, Jacqueline Gädtke, Zeus Tipado, Miguel Castelo-Branco, Rainer Goebel, Michael Lührs, Bettina Sorger. "The MULtiple PAradigms (MULPA) dataset". https://zenodo.org/doi/10.5281/zenodo.21033498. This deposit is a signal-identical BIDS conversion of that release.
+Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, Manu da Cunha Seiffert, Rik Lavicka, Vendija Skeltona, Daniëlle Evenblij, Assunta Ciarlo, Armin Heinecke, Jacqueline Gädtke, Zeus Tipado, Miguel Castelo-Branco, Rainer Goebel, Michael Lührs, Bettina Sorger. "The MULtiple PAradigms (MULPA) dataset". https://zenodo.org/doi/10.5281/zenodo.21033498. This deposit is a BIDS-converted BIDS conversion of that release.
 
 ## Source
 
@@ -30,7 +30,7 @@ Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, 
 
 ## At a glance
 
-- 57 participant(s); 450 SNIRF recording(s); task(s): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 12.6008 Hz (conversion is signal-identical; details in Conversion below).
+- 57 participant(s); 450 SNIRF recording(s); task(s): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 12.6008 Hz (conversion is BIDS-converted; details in Conversion below).
 
 ## Contents of this copy
 
@@ -72,7 +72,7 @@ Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, 
 
 ## Source data, code and quality checks (version 1.0.2)
 
-- sourcedata/zenodo_21033498/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/zenodo_21033498/: the original release files from the upstream release (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK (events outside the recording: 4 after end, 0 before start); channel layout CONSISTENT, 59 outlier recordings.

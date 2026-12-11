@@ -1,3 +1,6 @@
+1.0.14 2026-12-11
+  - Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+
 1.0.13 2026-12-02
   - aligned dataset Name with source metadata title.
   - aligned README H1 title with dataset Name.
