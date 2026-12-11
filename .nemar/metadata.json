@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired with two cascaded NIRSport2 systems (760 and 850 nm, about 12.6 Hz) and comprise 450 SNIRF recordings totalling roughly 40 hours. This copy is a signal-identical BIDS-NIRS conversion of the public Zenodo release, with events and optode positions included.",
-  "methods_description": "Recordings were acquired with two cascaded NIRx NIRSport2 systems (32 sources, 28 + 32 short-separation detectors, 268 channels) at about 12.6 Hz with wavelengths of 760 and 850 nm. Participants completed seven tasks, and stimuli were presented with PsychoPy. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants, collected with NIRSport2 devices across seven tasks: emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state and visual. The release comprises 450 SNIRF recordings (about 40 hours) with 760 and 850 nm wavelengths, short-separation channels and event annotations. This copy is a BIDS-NIRS conversion of the public Zenodo release, and the data were used to study how data quality explains inter-individual task differences.",
+  "methods_description": "Data were acquired with two cascaded NIRx NIRSport2 systems (32 sources, 28 + 32 short detectors, 268 channels) at about 12.6 Hz, at wavelengths of 760 and 850 nm. Participants completed seven tasks (emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state, visual). The data were converted to BIDS-NIRS with SNIRF files copied without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -104,10 +104,10 @@
       "term": "emotion"
     },
     {
-      "term": "data quality"
+      "term": "resting state"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "data quality"
     }
   ],
   "related_identifiers": [
@@ -146,6 +146,7 @@
     "8.75 GB (451 files)"
   ],
   "formats": [
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -155,5 +156,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c4fae0ea4fd1dbad1ff8df72b81e935ec4cecd4ed2ea6d82d649aa894ead76e6"
+  "source_hash": "8d64e72573513306d47000ed18d47ae204dda3a54ec6ff609377aa18b482c1fa"
 }
