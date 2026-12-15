@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants, collected with NIRSport2 devices across seven tasks: emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state and visual. The release comprises 450 SNIRF recordings (about 40 hours) with 760 and 850 nm wavelengths, short-separation channels and event annotations. This copy is a BIDS-NIRS conversion of the public Zenodo release, and the data were used to study how data quality explains inter-individual task differences.",
-  "methods_description": "Data were acquired with two cascaded NIRx NIRSport2 systems (32 sources, 28 + 32 short detectors, 268 channels) at about 12.6 Hz, at wavelengths of 760 and 850 nm. Participants completed seven tasks (emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state, visual). The data were converted to BIDS-NIRS with SNIRF files copied without filtering or resampling.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired with two cascaded NIRx NIRSport2 systems, using long and short-separation channels at about 12.6 Hz. This BIDS-NIRS copy stores the recordings in SNIRF format with events, optode positions and participant information.",
+  "methods_description": "Data were recorded with two cascaded NIRx NIRSport2 devices (32 sources, 60 detectors including short-separation detectors, 760 and 850 nm wavelengths) at a sampling rate of about 12.6 Hz. Participants completed seven task paradigms. Recordings were converted to BIDS-NIRS with SNIRF files copied unchanged, apart from metadata anonymization.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -92,10 +92,9 @@
       "term": "fNIRS"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "multiple paradigms"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "motor imagery"
@@ -104,10 +103,13 @@
       "term": "emotion"
     },
     {
+      "term": "music"
+    },
+    {
       "term": "resting state"
     },
     {
-      "term": "data quality"
+      "term": "visual task"
     }
   ],
   "related_identifiers": [
@@ -156,5 +158,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8d64e72573513306d47000ed18d47ae204dda3a54ec6ff609377aa18b482c1fa"
+  "source_hash": "eace3e8805537f51b084949fb2ba6e40997c4457ce8175d4b373772e51ebf463"
 }
