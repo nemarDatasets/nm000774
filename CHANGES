@@ -1,3 +1,6 @@
+1.0.15 2026-12-15
+  - Remediation: CHANGES history reconciled to this release (Version 1.0.15); EthicsApprovals deduplicated to the single verbatim Zenodo record quote (ERCPN-255_99_07_2022); SourceDatasets pinned to Zenodo version record 23163739 (10.5281/zenodo.23163739); sourcedata/subject_map.tsv removed from tree to quarantine (participant crosswalk not in release tree).
+
 1.0.14 2026-12-11
   - Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
 
