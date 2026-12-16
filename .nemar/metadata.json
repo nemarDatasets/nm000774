@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired with two cascaded NIRx NIRSport2 systems, using long and short-separation channels at about 12.6 Hz. This BIDS-NIRS copy stores the recordings in SNIRF format with events, optode positions and participant information.",
-  "methods_description": "Data were recorded with two cascaded NIRx NIRSport2 devices (32 sources, 60 detectors including short-separation detectors, 760 and 850 nm wavelengths) at a sampling rate of about 12.6 Hz. Participants completed seven task paradigms. Recordings were converted to BIDS-NIRS with SNIRF files copied unchanged, apart from metadata anonymization.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing multiple paradigms: emotion, visual, motor action, motor imagery (including a frequency-change variant), music listening, and resting state. Data were acquired with two cascaded NIRSport2 systems (760 and 850 nm, about 12.6 Hz) with short-distance channels, and are provided in BIDS-NIRS format using SNIRF files. The dataset supports analyses of data quality and inter-individual task differences in fNIRS.",
+  "methods_description": "Data were recorded with two cascaded NIRx NIRSport2 devices (32 sources, 28 + 32 short detectors, wavelengths 760 and 850 nm, sampling rate about 12.6 Hz) across seven tasks. Recordings were converted to BIDS-NIRS (SNIRF) without filtering or resampling; events were taken from the source events.tsv files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -94,6 +94,7 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -109,7 +110,7 @@
       "term": "resting state"
     },
     {
-      "term": "visual task"
+      "term": "data quality"
     }
   ],
   "related_identifiers": [
