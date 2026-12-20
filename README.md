@@ -30,7 +30,7 @@ Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, 
 
 ## At a glance
 
-- 57 participant(s); 450 SNIRF recording(s); task(s): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; 268 channels per recording; sampling 12.6008 Hz (see Conversion below).
+- 57 participant(s); 450 SNIRF recording(s); task(s): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; 268 channels per recording; sampling 12.6008 Hz (12.6 Hz) (see Conversion below).
 
 ## Contents of this copy
 
@@ -97,8 +97,8 @@ Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, 
 - Paper/report check, device.n_short: the repository record states 32 (doi:10.5281/zenodo.23163739, record > description (Abstract), paragraph 8); the deposited data show 64. The data were kept as released (raw data are the reference).
 
 ## Directory layout
-- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
-- `sub-*/nirs/`: 57 subject directories containing 450 continuous-wave SNIRF recordings (268 optical channels per recording at 12.6008 Hz across 7 tasks: `emotion`, `motoraction`, `motorimagery`, `motorimageryfreqchange`, `music`, `restingstate`, `visual`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-emotion_events.json`, `task-motoraction_events.json`, `task-motorimagery_events.json`, `task-motorimageryfreqchange_events.json`, `task-music_events.json`, `task-restingstate_events.json`, `task-visual_events.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
+- `sub-*/nirs/`: 57 subject directories containing 450 continuous-wave SNIRF recordings (268 optical channels per recording at 12.6008 Hz (12.6 Hz) across 7 tasks: `emotion`, `motoraction`, `motorimagery`, `motorimageryfreqchange`, `music`, `restingstate`, `visual`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `sourcedata/`: upstream Zenodo manifests (`MANIFEST.tsv`, `EXCLUDED.tsv`), provenance notes (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), and `sourcedata/paper/`.
 - `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
