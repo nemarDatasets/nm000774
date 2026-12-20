@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing multiple paradigms: emotion, visual, motor action, motor imagery (including a frequency-change variant), music listening, and resting state. Data were acquired with two cascaded NIRSport2 systems (760 and 850 nm, about 12.6 Hz) with short-distance channels, and are provided in BIDS-NIRS format using SNIRF files. The dataset supports analyses of data quality and inter-individual task differences in fNIRS.",
-  "methods_description": "Data were recorded with two cascaded NIRx NIRSport2 devices (32 sources, 28 + 32 short detectors, wavelengths 760 and 850 nm, sampling rate about 12.6 Hz) across seven tasks. Recordings were converted to BIDS-NIRS (SNIRF) without filtering or resampling; events were taken from the source events.tsv files.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing seven paradigms: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired with two cascaded NIRx NIRSport2 devices (268 channels, including short-separation channels) at about 12.6 Hz, totalling roughly 40 hours across 450 SNIRF recordings. This copy is a BIDS-NIRS conversion of the public Zenodo release.",
+  "methods_description": "Recordings were acquired with two cascaded NIRx NIRSport2 systems (32 sources, 28 + 32 short detectors, 268 channels) at 760 and 850 nm with a sampling rate of 12.6 Hz. Participants completed seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Optode positions are given in an MNI/template coordinate frame.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -98,19 +98,19 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
+      "term": "multiple paradigms"
+    },
+    {
       "term": "motor imagery"
     },
     {
       "term": "emotion"
     },
     {
-      "term": "music"
-    },
-    {
-      "term": "resting state"
-    },
-    {
       "term": "data quality"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -159,5 +159,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "eace3e8805537f51b084949fb2ba6e40997c4457ce8175d4b373772e51ebf463"
+  "source_hash": "b65a893f9030785b937b2cac79ef71f77ed01fe798f32f4a4a07facb779133c0"
 }
