@@ -4,7 +4,7 @@
 	- Verified official CC-BY-NC-4.0 LICENSE file and tab-separated CHANGES formatting.
 
 1.0.15	2026-12-15
-	- Remediation: CHANGES history reconciled to this release (Version 1.0.15); EthicsApprovals deduplicated to the single verbatim Zenodo record quote (ERCPN-255_99_07_2022); SourceDatasets pinned to Zenodo version record 23163739 (10.5281/zenodo.23163739); sourcedata/subject_map.tsv removed from tree to quarantine (participant crosswalk not in release tree).
+	- Remediation: CHANGES history reconciled to this release (Version 1.0.15); EthicsApprovals deduplicated to the single verbatim Zenodo record quote (ERCPN-255_99_07_2022); SourceDatasets pinned to Zenodo version record 23163739 (10.5281/zenodo.23163739); the subject mapping table removed from tree to quarantine (participant crosswalk not in release tree).
 
 1.0.14	2026-12-11
 	- Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
@@ -24,7 +24,7 @@
 
 1.0.11	2026-11-30
 	- Name set to "The MULtiple PAradigms (MULPA) dataset (fNIRS)" on 2026-11-20.
-	- README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+	- README: the mapping from source codes to BIDS labels is stated to be in the subject mapping table (it said the mapping was not included).
 
 1.0.10	2026-11-18
 	- Remaining notes on the distribution of this dataset (sourcedata/README, code/ notes) corrected; the source licence permits redistribution.
@@ -58,7 +58,7 @@
 1.0.2	2026-11-05
 	- code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
 	- Name changed to "fNIRS across multiple paradigms in adults (Raible et al. 2026)"; README title updated to match.
-	- The participant-code to BIDS-label table moved from code/review/ to sourcedata/subject_map.tsv.
+	- The participant-code to BIDS-label table moved from code/review/ to the subject mapping table.
 
 1.0.1	2026-11-05
 	- sourcedata/zenodo_21033498/ added: the 0 files of the original release as downloaded (1 left out for privacy, listed in EXCLUDED.tsv), with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.
