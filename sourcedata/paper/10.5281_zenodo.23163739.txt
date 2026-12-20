@@ -1,7 +1,7 @@
 # Plain text of the repository record: Raible, Sophie (first author) (2026). The MULtiple PAradigms (MULPA) dataset. https://doi.org/10.5281/zenodo.23163739
 # Source of this copy: https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 (v1.1), retrieved 2026-11-08T15:29:04Z; source sha256 7375b7d5470e694e518a6018d4c43c35b66bbfec0af01ab12835d9e12f9e087f.
 # Licence of this copy: CC-BY-NC (https://creativecommons.org/licenses/by-nc/4.0/); non-commercial redistribution allowed (private non-commercial copy).
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the metadata verification (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 ## record
 
