@@ -1,9 +1,9 @@
 # Review packet: zenodo_21033498
 
 - cid: zenodo:21033498 | family: snirf | census format: snirf | device: NIRx | licence: CC-BY-NC-4.0 | census hours 39.91 | census participants 57
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/zenodo_21033498/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/778b30764e/scripts/fnirs_bids (commit 778b30764e)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/778b30764e/scripts/fnirs_bids/configs/zenodo_21033498.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit 778b30764e)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json

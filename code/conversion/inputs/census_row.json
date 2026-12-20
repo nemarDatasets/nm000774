@@ -94,7 +94,7 @@
  "size_gb": "4.24",
  "checksums_available": "yes",
  "checksums_src": "repository checksums verified for 1 files at download",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/zenodo/21033498",
+ "local_path": "<PATH_TO_DATA>",
  "mirrors": "zenodo:23163739 (decide-loop duplicate); 10.5281/zenodo.21033498 (DataCite related)",
  "flags": "none",
  "notes": "none",

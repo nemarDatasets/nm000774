@@ -9,7 +9,7 @@ Overview This dataset was first described in “All signals considered: Data qua
 
 ## Citation and contact
 
-Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, Manu da Cunha Seiffert, Rik Lavicka, Vendija Skeltona, Daniëlle Evenblij, Assunta Ciarlo, Armin Heinecke, Jacqueline Gädtke, Zeus Tipado, Miguel Castelo-Branco, Rainer Goebel, Michael Lührs, Bettina Sorger. "The MULtiple PAradigms (MULPA) dataset". https://zenodo.org/doi/10.5281/zenodo.21033498. This deposit is a BIDS-converted BIDS conversion of that release.
+Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, Manu da Cunha Seiffert, Rik Lavicka, Vendija Skeltona, Daniëlle Evenblij, Assunta Ciarlo, Armin Heinecke, Jacqueline Gädtke, Zeus Tipado, Miguel Castelo-Branco, Rainer Goebel, Michael Lührs, Bettina Sorger. "The MULtiple PAradigms (MULPA) dataset". https://zenodo.org/doi/10.5281/zenodo.21033498. This deposit is a BIDS-NIRS conversion of that release.
 
 ## Source
 
@@ -30,7 +30,7 @@ Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, 
 
 ## At a glance
 
-- 57 participant(s); 450 SNIRF recording(s); task(s): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; sampling 12.6008 Hz (conversion is BIDS-converted; details in Conversion below).
+- 57 participant(s); 450 SNIRF recording(s); task(s): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; 268 channels per recording; sampling 12.6008 Hz (see Conversion below).
 
 ## Contents of this copy
 
@@ -95,3 +95,10 @@ Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, 
 - Paper/report check, placement.n_detectors: the repository record states 28 (doi:10.5281/zenodo.23163739, record > description (Abstract), paragraph 8); the deposited data show 60 (match note: 28 long-distance detectors plus 32 short-distance detectors (60 detector optodes in total)). The data were kept as released (raw data are the reference).
 - Paper/report check, placement.n_channels: the repository record states 102 (doi:10.5281/zenodo.23163739, record > description (Abstract), paragraph 8); the deposited data show 134 (match note: 102 long + 32 short = 134 channels). The data were kept as released (raw data are the reference).
 - Paper/report check, device.n_short: the repository record states 32 (doi:10.5281/zenodo.23163739, record > description (Abstract), paragraph 8); the deposited data show 64. The data were kept as released (raw data are the reference).
+
+## Directory layout
+- `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
+- `sub-*/nirs/`: 57 subject directories containing 450 continuous-wave SNIRF recordings (268 optical channels per recording at 12.6008 Hz across 7 tasks: `emotion`, `motoraction`, `motorimagery`, `motorimageryfreqchange`, `music`, `restingstate`, `visual`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sourcedata/`: upstream Zenodo manifests (`MANIFEST.tsv`, `EXCLUDED.tsv`), provenance notes (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), and `sourcedata/paper/`.
+- `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
+- `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
