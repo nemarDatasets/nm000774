@@ -122,9 +122,9 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (bids-converter, scripts/fnirs_bids)",
       "Version": "778b30764e",
-      "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemarDatasets",
       "Description": "Conversion of the public release to BIDS-NIRS"
     }
   ],
@@ -261,7 +261,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Original description (repository metadata, shortened)
 
-Overview This dataset was first described in “All signals considered: Data quality partially explains inter-individual task differences in a large, open fNIRS dataset” (Raible and Pereira et al., 2026; https://doi.org/10.64898/2026-06.728412) and contains raw continuous-wave functional [...]
+Overview This dataset was first described in “All signals considered: Data quality partially explains inter-individual task differences in a large, open fNIRS dataset” (Raible and Pereira et al., 2026; https://doi.org/10.64898/2026-06.728412) and contains raw continuous-wave functional ...
 
 ## Source
 
