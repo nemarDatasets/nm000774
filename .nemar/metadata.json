@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired with two cascaded NIRx NIRSport2 systems (268 channels, 760 and 850 nm, 12.6 Hz) and are provided in BIDS-NIRS format with SNIRF files, events, and optode positions. The dataset supports investigation of inter-individual task differences and data quality in a large open fNIRS collection.",
-  "methods_description": "fNIRS data were recorded with two cascaded NIRx NIRSport2 devices (32 sources, 28 standard and 32 short-distance detectors, 268 channels, wavelengths 760 and 850 nm, sampling rate about 12.6 Hz). Each participant completed multiple paradigms, including emotion, visual, motor action, motor imagery, music listening, and resting state. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing seven tasks: emotion, motor action, motor imagery, motor imagery with frequency change, music, resting state, and visual stimulation. Data were acquired with two cascaded NIRx NIRSport2 systems (268 channels, including short-separation channels, at 12.6 Hz) and are provided in BIDS-NIRS format with SNIRF files. The dataset supports analyses of inter-individual task differences and data quality in large open fNIRS data.",
+  "methods_description": "Recordings were acquired with two cascaded NIRx NIRSport2 devices (32 sources, 60 detectors including short detectors, 268 channels, wavelengths 760 and 850 nm, sampling rate about 12.6 Hz). Participants completed seven task paradigms. The NEMAR copy was converted to BIDS-NIRS with signals left unfiltered and unresampled, and events kept as in the source BIDS events.tsv files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -101,13 +101,16 @@
       "term": "emotion"
     },
     {
+      "term": "music"
+    },
+    {
       "term": "resting state"
     },
     {
-      "term": "data quality"
+      "term": "visual stimulation"
     },
     {
-      "term": "multi-paradigm"
+      "term": "data quality"
     }
   ],
   "related_identifiers": [
@@ -156,5 +159,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6067f2697504cf7f68a80602b2ad3e881cdfb5ae2bed86fa3d849b7c8910fb0b"
+  "source_hash": "efbbc4b85977971884628e6f64cd47cb01905f19cffc2611d919ba114a6655fe"
 }
