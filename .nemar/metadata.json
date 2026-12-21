@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset is a large, open continuous-wave fNIRS collection from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Recordings were acquired with cascaded NIRx NIRSport2 systems (32 sources, 268 channels including short-separation channels, 760/850 nm) at about 12.6 Hz, totaling roughly 40 hours across 450 SNIRF recordings. This copy is a BIDS-NIRS conversion of the Zenodo release, supporting research on data quality and inter-individual task differences in fNIRS.",
-  "methods_description": "Data were recorded with two cascaded NIRx NIRSport2 devices (32 sources, 28 standard and 32 short detectors, 268 channels, wavelengths 760 and 850 nm, sampling rate 12.6 Hz). Seven tasks were run per participant with PsychoPy-delivered stimuli. Ethical approval was obtained from Maastricht University's Ethics Review Committee Psychology and Neuroscience.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired with two cascaded NIRx NIRSport2 systems (268 channels, 760 and 850 nm, 12.6 Hz) and are provided in BIDS-NIRS format with SNIRF files, events, and optode positions. The dataset supports investigation of inter-individual task differences and data quality in a large open fNIRS collection.",
+  "methods_description": "fNIRS data were recorded with two cascaded NIRx NIRSport2 devices (32 sources, 28 standard and 32 short-distance detectors, 268 channels, wavelengths 760 and 850 nm, sampling rate about 12.6 Hz). Each participant completed multiple paradigms, including emotion, visual, motor action, motor imagery, music listening, and resting state. Ethical approval was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -107,7 +107,7 @@
       "term": "data quality"
     },
     {
-      "term": "music"
+      "term": "multi-paradigm"
     }
   ],
   "related_identifiers": [
@@ -156,5 +156,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6fb2bad7f75b4e7e26ee2f50411ea1d1091f03eb844e14eb5c4ace2b5f1da986"
+  "source_hash": "6067f2697504cf7f68a80602b2ad3e881cdfb5ae2bed86fa3d849b7c8910fb0b"
 }
