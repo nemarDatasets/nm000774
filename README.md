@@ -98,7 +98,7 @@ Sophie Raible, João Pereira, Foivos Kotsogiannis, Bruno Direito, Teresa Sousa, 
 
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-emotion_events.json`, `task-motoraction_events.json`, `task-motorimagery_events.json`, `task-motorimageryfreqchange_events.json`, `task-music_events.json`, `task-restingstate_events.json`, `task-visual_events.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
-- `sub-*/nirs/`: 57 subject directories containing 450 continuous-wave SNIRF recordings (268 optical channels per recording at 12.6008 Hz (12.6 Hz) across 7 tasks: `emotion`, `motoraction`, `motorimagery`, `motorimageryfreqchange`, `music`, `restingstate`, `visual`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sub-*/nirs/`: 57 subject directories containing 450 continuous-wave SNIRF recordings (268 optical channels (332 total channels) per recording at 12.6008 Hz (12.6 Hz) across 7 tasks: `emotion`, `motoraction`, `motorimagery`, `motorimageryfreqchange`, `music`, `restingstate`, `visual`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `sourcedata/`: upstream Zenodo manifests (`MANIFEST.tsv`, `EXCLUDED.tsv`), provenance notes (`sourcedata/README`, `sourcedata/LICENCE-source.txt`), and `sourcedata/paper/`.
 - `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
