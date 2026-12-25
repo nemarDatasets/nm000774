@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired at Maastricht University with a NIRx NIRSport2 system (268 channels including short-separation channels, 760 and 850 nm). This copy is a BIDS-NIRS conversion of the public Zenodo release, with SNIRF recordings, events, optode positions and quality-check reports.",
-  "methods_description": "Raw continuous-wave fNIRS was recorded with a NIRx NIRSport2 at about 12.6 Hz, using 134 source-detector pairs (102 regular and 32 short-separation) at two wavelengths (760 and 850 nm). Seven tasks were presented per participant. Recordings were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains raw continuous-wave fNIRS recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired at Maastricht University with a NIRx NIRSport2 system (268 optical channels per recording, including short-separation channels). This copy is converted to BIDS-NIRS (SNIRF) and includes optode positions, events, and quality-check outputs.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at about 12.6 Hz using wavelengths of 760 and 850 nm. Each recording has 134 source-detector pairs, 32 of them short-separation. Optode positions are given in an MNI/template coordinate system. Source SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -112,7 +112,7 @@
       "term": "resting state"
     },
     {
-      "term": "short-separation channels"
+      "term": "multiple paradigms"
     }
   ],
   "related_identifiers": [
@@ -156,5 +156,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6d32b02f8affbc6f1d6f015fa30f03a4115069d981925b7486414530577fca14"
+  "source_hash": "cc23291d7f63dba4cf8b9eecf788803cb240f50a2b71e49fc8ce1b21e961a699"
 }
