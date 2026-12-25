@@ -5,26 +5,27 @@
   "License": "CC-BY-NC-4.0",
   "Authors": [
     "Sophie Raible",
-    "Jo\u00e3o Pereira",
+    "João Pereira",
     "Foivos Kotsogiannis",
     "Bruno Direito",
     "Teresa Sousa",
     "Manu da Cunha Seiffert",
     "Rik Lavicka",
     "Vendija Skeltona",
-    "Dani\u00eblle Evenblij",
+    "Daniëlle Evenblij",
     "Assunta Ciarlo",
     "Armin Heinecke",
-    "Jacqueline G\u00e4dtke",
+    "Jacqueline Gädtke",
     "Zeus Tipado",
+    "David M. A. Mehler",
+    "Simon H. Kohl",
     "Miguel Castelo-Branco",
     "Rainer Goebel",
-    "Michael L\u00fchrs",
+    "Michael Lührs",
     "Bettina Sorger"
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.23163739",
-    "https://zenodo.org/doi/10.5281/zenodo.21033498",
     "https://doi.org/10.64898/2026.06.06.728412"
   ],
   "GeneratedBy": [
@@ -39,12 +40,12 @@
     {
       "DOI": "10.5281/zenodo.23163739",
       "URL": "https://zenodo.org/records/23163739",
-      "Version": "23163739"
+      "Version": "v1.1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.64898/2026.06.06.728412).",
   "EthicsApprovals": [
     "Ethical approval for data collection was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022)."
   ],
-  "Version": "1.0.16"
+  "Version": "1.0.17"
 }

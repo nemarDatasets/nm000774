@@ -1,5 +1,10 @@
+1.0.17	2026-12-25
+	- Recorded the removal of sourcedata/ from this copy on 2026-12-25 (NEMAR administrator edit; no recording, channel or event file changed) and removed every reference to it from the README.
+	- Completed Authors with the two creators of the source record that were missing (19 in total).
+	- Pinned the source version to v1.1 and corrected a malformed paper DOI in the README.
+	- Corrected the README account of detector and channel counts, which agree with the source record.
+
 1.0.16	2026-12-20
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
 	- Renamed README to README.md, documented 268 channels per recording, removed duplicate-word boilerplate, and added Directory layout section.
 	- Verified official CC-BY-NC-4.0 LICENSE file and tab-separated CHANGES formatting.
