@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 57 participants performing seven tasks: emotion, motor action, motor imagery, motor imagery with frequency change, music, visual stimulation and resting state. Data were acquired with two cascaded NIRSport2 systems (268 channels, including short-separation channels) at 12.6 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of the original Zenodo release, totaling about 40 hours across 450 recordings.",
-  "methods_description": "Recordings were acquired with two cascaded NIRx NIRSport2 devices (32 sources, 28 + 32 short detectors, wavelengths 760 and 850 nm) at about 12.6 Hz. Participants completed seven task paradigms. Events were curated in per-run events.tsv files. The SNIRF files were converted to BIDS-NIRS without filtering or resampling of the signals.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains continuous-wave fNIRS recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired at Maastricht University with a NIRx NIRSport2 system (268 channels including short-separation channels, 760 and 850 nm). This copy is a BIDS-NIRS conversion of the public Zenodo release, with SNIRF recordings, events, optode positions and quality-check reports.",
+  "methods_description": "Raw continuous-wave fNIRS was recorded with a NIRx NIRSport2 at about 12.6 Hz, using 134 source-detector pairs (102 regular and 32 short-separation) at two wavelengths (760 and 850 nm). Seven tasks were presented per participant. Recordings were converted to BIDS-NIRS (SNIRF) without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,7 +85,9 @@
         }
       ]
     },
-    "Bettina Sorger": {}
+    "Bettina Sorger": {},
+    "David M. A. Mehler": {},
+    "Simon H. Kohl": {}
   },
   "keywords": [
     {
@@ -94,6 +96,7 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -109,7 +112,7 @@
       "term": "resting state"
     },
     {
-      "term": "visual stimulation"
+      "term": "short-separation channels"
     }
   ],
   "related_identifiers": [
@@ -132,11 +135,6 @@
       "identifier": "https://nemar.org/dataset/nm000774",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.5281/zenodo.21033498",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
@@ -158,5 +156,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "37e8bde8bc2f6acb5f476c3fd4f6b30a658d7a103a0be5c427a3c30394128b19"
+  "source_hash": "6d32b02f8affbc6f1d6f015fa30f03a4115069d981925b7486414530577fca14"
 }
