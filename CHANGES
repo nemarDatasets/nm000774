@@ -33,10 +33,10 @@
 	- README: the mapping from source codes to BIDS labels is stated to be in the subject mapping table (it said the mapping was not included).
 
 1.0.10	2026-11-18
-	- Remaining notes on the distribution of this dataset (sourcedata/README, code/ notes) corrected; the source licence permits redistribution.
+	- Remaining notes on the distribution of this dataset (the source notes, code/ notes) corrected; the source licence permits redistribution.
 
 1.0.9	2026-11-18
-	- sourcedata/LICENCE-source.txt: wording on redistribution corrected; the source licence permits redistribution.
+	- source licence note: wording on redistribution corrected; the source licence permits redistribution.
 
 1.0.8	2026-11-18
 	- LICENSE added with the full licence text; Version field added to dataset_description.json.
@@ -57,7 +57,7 @@
 
 1.0.3	2026-11-09
 	- Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
-	- sourcedata/paper/10.5281_zenodo.23163739.txt added: plain text of the paper (with its licence note, LICENSE.txt).
+	- paper text added to sourcedata: plain text of the paper (with its licence note, LICENSE.txt).
 	- dataset_description.json: EthicsApprovals added.
 	- README "Known issues": 3 differences between the repository record and the data recorded; the data were kept.
 
@@ -67,7 +67,7 @@
 	- The participant-code to BIDS-label table moved from code/review/ to the subject mapping table.
 
 1.0.1	2026-11-05
-	- sourcedata/zenodo_21033498/ added: the 0 files of the original release as downloaded (1 left out for privacy, listed in EXCLUDED.tsv), with a checksum manifest (MANIFEST.tsv); sourcedata/README and sourcedata/LICENCE-source.txt describe origin and licence.
+	- source release folder added to sourcedata: the 0 files of the original release as downloaded (1 left out for privacy, listed in EXCLUDED.tsv), with a checksum manifest (MANIFEST.tsv); the source notes and licence note describe origin and licence.
 	- code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
 	- code/qc/ added: QC results (unit and channel-layout checks).
 	- CHANGES added.
