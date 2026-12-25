@@ -1,3 +1,6 @@
+1.0.18	2026-12-25
+	- Removed contact addresses and references to other datasets from code/, and fixed a syntax error in code/pipeline/enrich.py. The shell scripts in code/pipeline/ keep redacted paths, so they are for reference and do not run as they are. No recording, channel or event file changed.
+
 1.0.17	2026-12-25
 	- Recorded the removal of sourcedata/ from this copy on 2026-12-25 (NEMAR administrator edit; no recording, channel or event file changed) and removed every reference to it from the README.
 	- Completed Authors with the two creators of the source record that were missing (19 in total).
