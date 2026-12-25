@@ -1,7 +1,0 @@
-Repository record: The MULtiple PAradigms (MULPA) dataset
-DOI: https://doi.org/10.5281/zenodo.23163739
-Journal / year: n/a 2026
-File: 10.5281_zenodo.23163739.txt: plain text of the copy at https://api.datacite.org/dois/10.5281%2Fzenodo.23163739 (v1.1); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY-NC (https://creativecommons.org/licenses/by-nc/4.0/); non-commercial redistribution allowed (private non-commercial copy). Source of the licence statement: upstream_metadata.json (licence_of_this_copy); text record text/nm000774.txt; retrieved 2026-11-08T15:29:04Z.
-Please cite the repository record; the licence terms above apply to these files.
-Non-commercial licence: included only because this NEMAR copy is private and non-commercial; remove before any public or commercial release.
