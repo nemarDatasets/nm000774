@@ -2,31 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains raw continuous-wave fNIRS recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired at Maastricht University with a NIRx NIRSport2 system (268 optical channels per recording, including short-separation channels). This copy is converted to BIDS-NIRS (SNIRF) and includes optode positions, events, and quality-check outputs.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at about 12.6 Hz using wavelengths of 760 and 850 nm. Each recording has 134 source-detector pairs, 32 of them short-separation. Optode positions are given in an MNI/template coordinate system. Source SNIRF files were converted to BIDS without filtering or resampling.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains raw continuous-wave fNIRS recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired at Maastricht University with a NIRx NIRSport2 system (760 and 850 nm) and are provided in BIDS-NIRS format with SNIRF files. The dataset supports study of inter-individual task differences and data quality in fNIRS.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device at about 12.6 Hz, using 102 regular and 32 short-separation source-detector pairs measured at two wavelengths (760 and 850 nm), giving 268 channels. Optode positions are given in an MNI/template coordinate system. SNIRF files were converted to BIDS-NIRS without filtering or resampling the signals.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
-  "authors": [
-    "Sophie Raible",
-    "João Pereira",
-    "Foivos Kotsogiannis",
-    "Bruno Direito",
-    "Teresa Sousa",
-    "Manu da Cunha Seiffert",
-    "Rik Lavicka",
-    "Vendija Skeltona",
-    "Daniëlle Evenblij",
-    "Assunta Ciarlo",
-    "Armin Heinecke",
-    "Jacqueline Gädtke",
-    "Zeus Tipado",
-    "David M. A. Mehler",
-    "Simon H. Kohl",
-    "Miguel Castelo-Branco",
-    "Rainer Goebel",
-    "Michael Lührs",
-    "Bettina Sorger"
-  ],
   "keywords": [
     {
       "term": "fNIRS"
@@ -34,7 +13,6 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
@@ -81,7 +59,7 @@
     "nirs"
   ],
   "sizes": [
-    "8.75 GB (451 files)"
+    "25.86 GB (901 files)"
   ],
   "formats": [
     ".html",
@@ -94,5 +72,88 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cc23291d7f63dba4cf8b9eecf788803cb240f50a2b71e49fc8ce1b21e961a699"
+  "authors": {
+    "Sophie Raible": {
+      "orcid": "0000-0002-8836-1120",
+      "affiliations": [
+        {
+          "name": "Maastricht University",
+          "identifier": "https://ror.org/02jz4aj89",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "João Pereira": {},
+    "Foivos Kotsogiannis": {},
+    "Bruno Direito": {
+      "orcid": "0000-0002-3259-8815",
+      "affiliations": [
+        {
+          "name": "University of Coimbra",
+          "identifier": "https://ror.org/04z8k9a98",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Teresa Sousa": {
+      "orcid": "0000-0003-2652-3152",
+      "affiliations": [
+        {
+          "name": "University of Coimbra"
+        }
+      ]
+    },
+    "Manu da Cunha Seiffert": {},
+    "Rik Lavicka": {},
+    "Vendija Skeltona": {},
+    "Daniëlle Evenblij": {},
+    "Assunta Ciarlo": {},
+    "Armin Heinecke": {},
+    "Jacqueline Gädtke": {},
+    "Zeus Tipado": {},
+    "David M. A. Mehler": {},
+    "Simon H. Kohl": {},
+    "Miguel Castelo-Branco": {
+      "orcid": "0000-0003-4364-6373",
+      "affiliations": [
+        {
+          "name": "University of Coimbra",
+          "identifier": "https://ror.org/04z8k9a98",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Rainer Goebel": {
+      "orcid": "0000-0003-1780-2467",
+      "affiliations": [
+        {
+          "name": "Maastricht University",
+          "identifier": "https://ror.org/02jz4aj89",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brain Innovation (Netherlands)",
+          "identifier": "https://ror.org/03nbnyc28",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Michael Lührs": {
+      "orcid": "0000-0002-5888-0843",
+      "affiliations": [
+        {
+          "name": "Maastricht University",
+          "identifier": "https://ror.org/02jz4aj89",
+          "scheme": "ROR"
+        },
+        {
+          "name": "Brain Innovation (Netherlands)",
+          "identifier": "https://ror.org/03nbnyc28",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Bettina Sorger": {}
+  },
+  "source_hash": "4b42b7bc2af3fcd62bfa42a8858ae4e6661a8c6835996a5806730807c4ccd039"
 }
