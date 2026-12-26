@@ -1,3 +1,7 @@
+1.0.19	2026-12-26
+	- Removed duplicate recording sub-24_task-motorimagery (identical dataTimeSeries to sub-24_task-motoraction at source), bringing the dataset to 449 unique SNIRF recordings; updated README.md accordingly.
+	- Synced .nemar/metadata.json authors order with dataset_description.json Authors (19 authors).
+
 1.0.18	2026-12-25
 	- Removed contact addresses and references to other datasets from code/, and fixed a syntax error in code/pipeline/enrich.py. The shell scripts in code/pipeline/ keep redacted paths, so they are for reference and do not run as they are. No recording, channel or event file changed.
 

@@ -4,7 +4,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Overview and scope
 
-Raw continuous-wave fNIRS recordings of 57 participants in seven tasks (emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, resting state), acquired at Maastricht University. This copy holds the 450 SNIRF recordings and their BIDS sidecars. The `phenotype/` questionnaires, the task-presentation code and the stimulus files of the source release are not included; they remain available from the source record.
+Raw continuous-wave fNIRS recordings of 57 participants in seven tasks (emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, resting state), acquired at Maastricht University. This copy holds the 449 unique SNIRF recordings and their BIDS sidecars. The `phenotype/` questionnaires, the task-presentation code and the stimulus files of the source release are not included; they remain available from the source record.
 
 Citation: Raible, S. et al. (2026). The MULtiple PAradigms (MULPA) dataset (v1.1). Zenodo. https://doi.org/10.5281/zenodo.23163739. Please also cite the associated paper, https://doi.org/10.64898/2026.06.06.728412.
 
@@ -25,17 +25,17 @@ The source record states: "Ethical approval for data collection was obtained fro
 
 ## At a glance
 
-- 57 participant(s); 450 SNIRF recording(s); task(s): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; 268 channels per recording; sampling 12.6008 Hz (12.6 Hz) (see Conversion below).
+- 57 participant(s); 449 SNIRF recording(s); task(s): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual; device (sidecar): NIRx Medizintechnik GmbH NIRSport2; 268 channels per recording; sampling 12.6008 Hz (12.6 Hz) (see Conversion below).
 
 ## Contents of this copy
 
-- Recordings converted: 450 of 450 selected (snirf files in the release); subjects: 57; total duration: 40.006 h.
+- Recordings converted: 449 of 450 selected (1 duplicate recording `sub-24_task-motorimagery` removed); subjects: 57; total duration: 40.006 h.
 - fNIRS recording files found by the census, by format: {'snirf': 450}. Only the snirf files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'png': 16, 'wav': 10, 'csv': 9, 'psyexp': 7, 'xlsx': 5, 'py': 4, '': 2, 'html': 2, 'flow': 1, 'jpeg': 1, 'js': 1}. They stay available from the source repository.
 - Tasks (BIDS task labels): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual.
 - Device (census): NIRx.
 - Wavelengths (census, nm): 760; 850.
-- Signal type: channels.tsv type/units/status of 450 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
+- Signal type: channels.tsv type/units/status of 449 runs are those stated by the source BIDS channels.tsv (the SNIRF dataType is kept as exported by the authors).
 
 ## Participants
 
@@ -47,7 +47,7 @@ The source record states: "Ethical approval for data collection was obtained fro
 - SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
 - Subject labels: BIDS labels are as listed in participants.tsv.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 450 of 450 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- 449 of 449 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - The original source files are not included in this copy; they remain available from the source record.
 
 ## Optode positions
@@ -58,7 +58,7 @@ The source record states: "Ethical approval for data collection was obtained fro
 ## Events
 
 - 12855 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- For 450 runs the source BIDS events.tsv was copied as is (it is the curated event list).
+- For 449 runs the source BIDS events.tsv was copied as is (it is the curated event list).
 - Condition labels found by the census (in the release files; not necessarily in events.tsv): Baseline; Control; Non-Threatening; Threatening; Start; End; MotorAction; MentalImageryFreqChange; MentalImagery; NegValence_LowArousal; NegValence_HighArousal; PosValence_HighArousal.
 
 ## Known gaps
@@ -77,7 +77,9 @@ The source record describes 28 regular and 32 short-distance detectors (60 in to
 
 ## Directory layout
 - `dataset_description.json`, `README.md`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-emotion_events.json`, `task-motoraction_events.json`, `task-motorimagery_events.json`, `task-motorimageryfreqchange_events.json`, `task-music_events.json`, `task-restingstate_events.json`, `task-visual_events.json`: BIDS root metadata and official CC-BY-NC-4.0 license text.
-- `sub-*/nirs/`: 57 subject directories containing 450 continuous-wave SNIRF recordings (268 optical channels (332 total channels) per recording at 12.6008 Hz (12.6 Hz) across 7 tasks: `emotion`, `motoraction`, `motorimagery`, `motorimageryfreqchange`, `music`, `restingstate`, `visual`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sub-*/nirs/`: 57 subject directories containing 449 unique continuous-wave SNIRF recordings (268 optical channels (332 total channels) per recording at 12.6008 Hz (12.6 Hz) across 7 tasks: `emotion`, `motoraction`, `motorimagery`, `motorimageryfreqchange`, `music`, `restingstate`, `visual`) with per-file `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `code/`: BIDS-NIRS conversion, QC, and paper-match scripts/reports.
 - `derivatives/fnirs-montage/`: optode and channel positions mapped to fsaverage space.
 - `derivatives/neuralreport/`: 4-file automated signal-quality report (`report.html`, `summary.json`, `dataset_description.json`, `README.md`).
+
+- Note: `sub-24_task-motorimagery_nirs.snirf` (and its sidecars) was removed because its `dataTimeSeries` array duplicated `sub-24_task-motoraction_nirs.snirf` at the source.

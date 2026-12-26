@@ -6,89 +6,27 @@
   "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at about 12.6 Hz using wavelengths of 760 and 850 nm. Each recording has 134 source-detector pairs, 32 of them short-separation. Optode positions are given in an MNI/template coordinate system. Source SNIRF files were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
-  "authors": {
-    "Sophie Raible": {
-      "orcid": "0000-0002-8836-1120",
-      "affiliations": [
-        {
-          "name": "Maastricht University",
-          "identifier": "https://ror.org/02jz4aj89",
-          "scheme": "ROR"
-        }
-      ]
-    },
-    "João Pereira": {},
-    "Foivos Kotsogiannis": {},
-    "Bruno Direito": {
-      "orcid": "0000-0002-3259-8815",
-      "affiliations": [
-        {
-          "name": "University of Coimbra",
-          "identifier": "https://ror.org/04z8k9a98",
-          "scheme": "ROR"
-        }
-      ]
-    },
-    "Teresa Sousa": {
-      "orcid": "0000-0003-2652-3152",
-      "affiliations": [
-        {
-          "name": "University of Coimbra"
-        }
-      ]
-    },
-    "Manu da Cunha Seiffert": {},
-    "Rik Lavicka": {},
-    "Vendija Skeltona": {},
-    "Daniëlle Evenblij": {},
-    "Assunta Ciarlo": {},
-    "Armin Heinecke": {},
-    "Jacqueline Gädtke": {},
-    "Zeus Tipado": {},
-    "Miguel Castelo-Branco": {
-      "orcid": "0000-0003-4364-6373",
-      "affiliations": [
-        {
-          "name": "University of Coimbra",
-          "identifier": "https://ror.org/04z8k9a98",
-          "scheme": "ROR"
-        }
-      ]
-    },
-    "Rainer Goebel": {
-      "orcid": "0000-0003-1780-2467",
-      "affiliations": [
-        {
-          "name": "Maastricht University",
-          "identifier": "https://ror.org/02jz4aj89",
-          "scheme": "ROR"
-        },
-        {
-          "name": "Brain Innovation (Netherlands)",
-          "identifier": "https://ror.org/03nbnyc28",
-          "scheme": "ROR"
-        }
-      ]
-    },
-    "Michael Lührs": {
-      "orcid": "0000-0002-5888-0843",
-      "affiliations": [
-        {
-          "name": "Maastricht University",
-          "identifier": "https://ror.org/02jz4aj89",
-          "scheme": "ROR"
-        },
-        {
-          "name": "Brain Innovation (Netherlands)",
-          "identifier": "https://ror.org/03nbnyc28",
-          "scheme": "ROR"
-        }
-      ]
-    },
-    "Bettina Sorger": {},
-    "David M. A. Mehler": {},
-    "Simon H. Kohl": {}
-  },
+  "authors": [
+    "Sophie Raible",
+    "João Pereira",
+    "Foivos Kotsogiannis",
+    "Bruno Direito",
+    "Teresa Sousa",
+    "Manu da Cunha Seiffert",
+    "Rik Lavicka",
+    "Vendija Skeltona",
+    "Daniëlle Evenblij",
+    "Assunta Ciarlo",
+    "Armin Heinecke",
+    "Jacqueline Gädtke",
+    "Zeus Tipado",
+    "David M. A. Mehler",
+    "Simon H. Kohl",
+    "Miguel Castelo-Branco",
+    "Rainer Goebel",
+    "Michael Lührs",
+    "Bettina Sorger"
+  ],
   "keywords": [
     {
       "term": "fNIRS"
