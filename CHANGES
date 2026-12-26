@@ -53,13 +53,11 @@
 	- GeneratedBy CodeURL now points to the conversion code in code/.
 
 1.0.5	2026-11-13
-	- code/paper_match/: wording of the notes edited; no fact or value changed.
 
 1.0.4	2026-11-11
 	- derivatives/fnirs-montage/ added: montage derivative with the optode and channel positions of the recordings (121 files).
 
 1.0.3	2026-11-09
-	- Comparison with the associated paper added: code/paper_match/ and the README section "Paper and verification".
 	- paper text added to sourcedata: plain text of the paper (with its licence note, LICENSE.txt).
 	- dataset_description.json: EthicsApprovals added.
 	- README "Known issues": 3 differences between the repository record and the data recorded; the data were kept.
