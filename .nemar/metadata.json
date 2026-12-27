@@ -2,76 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The MULtiple PAradigms (MULPA) dataset",
-  "description": "The MULtiple PAradigms (MULPA) dataset contains raw continuous-wave fNIRS recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired at Maastricht University with a NIRx NIRSport2 system (760 and 850 nm) and are provided in BIDS-NIRS format with SNIRF files. The dataset supports study of inter-individual task differences and data quality in fNIRS.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 device at about 12.6 Hz, using 102 regular and 32 short-separation source-detector pairs measured at two wavelengths (760 and 850 nm), giving 268 channels. Optode positions are given in an MNI/template coordinate system. SNIRF files were converted to BIDS-NIRS without filtering or resampling the signals.",
+  "description": "The MULtiple PAradigms (MULPA) dataset contains raw continuous-wave fNIRS recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired at Maastricht University with a NIRx NIRSport2 system (760 and 850 nm) and are provided in BIDS-NIRS format with SNIRF files. The dataset supports studies of inter-individual task differences and fNIRS data quality.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at about 12.6 Hz using 102 regular and 32 short-separation source-detector pairs measured at two wavelengths (760 and 850 nm), giving 268 channels per recording. Participants completed seven tasks, and events were stored per run. Optode positions are given in a template (MNI) coordinate system.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "emotion"
-    },
-    {
-      "term": "music"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "multiple paradigms"
-    }
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.23163739",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.64898/2026.06.06.728412",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000774",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm000774",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
-  "modalities": [
-    "nirs"
-  ],
-  "sizes": [
-    "25.86 GB (901 files)"
-  ],
-  "formats": [
-    ".html",
-    ".json",
-    ".md",
-    ".py",
-    ".sh",
-    ".snirf",
-    ".tsv",
-    ".txt",
-    ".yml"
-  ],
   "authors": {
     "Sophie Raible": {
       "orcid": "0000-0002-8836-1120",
@@ -155,5 +89,72 @@
     },
     "Bettina Sorger": {}
   },
-  "source_hash": "4b42b7bc2af3fcd62bfa42a8858ae4e6661a8c6835996a5806730807c4ccd039"
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "multiple paradigms"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "emotion"
+    },
+    {
+      "term": "music"
+    },
+    {
+      "term": "signal quality"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23163739",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.64898/2026.06.06.728412",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000774",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000774",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "25.86 GB (901 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".yml"
+  ],
+  "source_hash": "8ab7dcfce98d0d6ea35bf217a879363bbbe351eb2e56882a92c06d6070f66531"
 }
