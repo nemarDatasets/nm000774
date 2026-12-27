@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "The MULtiple PAradigms (MULPA) dataset",
+  "title": "The MULtiple PAradigms (MULPA) dataset: fNIRS recordings of 57 healthy adults across seven paradigms (emotion, visual, motor action, motor imagery, frequency-change motor imagery, music, resting state)",
   "description": "The MULtiple PAradigms (MULPA) dataset contains raw continuous-wave fNIRS recordings from 57 participants performing seven tasks: emotion, visual, motor action, motor imagery, motor imagery with frequency change, music, and resting state. Data were acquired at Maastricht University with a NIRx NIRSport2 system (760 and 850 nm) and are provided in BIDS-NIRS format with SNIRF files. The dataset supports studies of inter-individual task differences and fNIRS data quality.",
   "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRSport2 at about 12.6 Hz using 102 regular and 32 short-separation source-detector pairs measured at two wavelengths (760 and 850 nm), giving 268 channels per recording. Participants completed seven tasks, and events were stored per run. Optode positions are given in a template (MNI) coordinate system.",
   "license": "CC-BY-NC-4.0",
@@ -156,6 +156,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8ab7dcfce98d0d6ea35bf217a879363bbbe351eb2e56882a92c06d6070f66531",
-  "name": "The MULtiple PAradigms (MULPA) dataset: fNIRS recordings of 57 healthy adults across seven paradigms (emotion, visual, motor action, motor imagery, frequency-change motor imagery, music, resting state)"
+  "source_hash": "8ab7dcfce98d0d6ea35bf217a879363bbbe351eb2e56882a92c06d6070f66531"
 }
