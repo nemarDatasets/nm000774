@@ -29,7 +29,8 @@ The source record states: "Ethical approval for data collection was obtained fro
 
 ## Contents of this copy
 
-- Recordings converted: 449 of 450 selected (1 duplicate recording `sub-24_task-motorimagery` removed); subjects: 57; total duration: 40.006 h.
+- Recordings converted: 449 of 450 selected (1 duplicate recording `sub-24_task-motorimagery` removed); subjects: 57; total duration: 39.90 h.
+- Three recordings are almost empty: `sub-52_task-music_run-1` (5 samples, 0.3 s), `sub-54_task-emotion` (12 samples, 0.9 s) and `sub-51_task-emotion` (51 samples, 4.0 s). They are kept for completeness; leave them out of analyses.
 - fNIRS recording files found by the census, by format: {'snirf': 450}. Only the snirf files were converted.
 - Other files in the release, not converted (file type: count, from the census inventory): {'png': 16, 'wav': 10, 'csv': 9, 'psyexp': 7, 'xlsx': 5, 'py': 4, '': 2, 'html': 2, 'flow': 1, 'jpeg': 1, 'js': 1}. They stay available from the source repository.
 - Tasks (BIDS task labels): emotion, motoraction, motorimagery, motorimageryfreqchange, music, restingstate, visual.
@@ -44,7 +45,7 @@ The source record states: "Ethical approval for data collection was obtained fro
 
 ## Conversion
 
-- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate reduced to year-month-01 (or set to unknown when the tag held no date), and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
+- SNIRF files were copied object by object (signals, time, probe, stimuli and auxiliary groups unchanged). Only /nirs/metaDataTags was rewritten: SubjectID set to the BIDS label, MeasurementDate set to the fixed placeholder 1985-01-01, which is not a recording date, and tags outside a technical allow-list (units, manufacturer, model, software version, measurement time of day) dropped.
 - Subject labels: BIDS labels are as listed in participants.tsv.
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
 - 449 of 449 converted files open with mne.io.read_raw_snirf (MNE-Python).

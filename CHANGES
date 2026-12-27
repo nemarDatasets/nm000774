@@ -1,4 +1,5 @@
 1.0.20	2026-12-27
+	- README: named three almost empty recordings, corrected the total duration to 39.90 h and the description of the placeholder date. No recording changed.
 	- Expanded dataset Name and README.md H1 to specify fNIRS modality, 57 healthy adults, and all seven paradigms while keeping the original title prefix.
 	- Corrected inaccurate 1.0.14 CHANGES wording (removed erroneous BrainVision reference on this SNIRF-only release).
 
