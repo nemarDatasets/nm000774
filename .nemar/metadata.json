@@ -156,5 +156,6 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "8ab7dcfce98d0d6ea35bf217a879363bbbe351eb2e56882a92c06d6070f66531"
+  "source_hash": "8ab7dcfce98d0d6ea35bf217a879363bbbe351eb2e56882a92c06d6070f66531",
+  "name": "The MULtiple PAradigms (MULPA) dataset: fNIRS recordings of 57 healthy adults across seven paradigms (emotion, visual, motor action, motor imagery, frequency-change motor imagery, music, resting state)"
 }

@@ -1,4 +1,4 @@
-# The MULtiple PAradigms (MULPA) dataset
+# The MULtiple PAradigms (MULPA) dataset: fNIRS recordings of 57 healthy adults across seven paradigms (emotion, visual, motor action, motor imagery, frequency-change motor imagery, music, resting state)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
 

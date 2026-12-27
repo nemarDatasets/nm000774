@@ -1,3 +1,7 @@
+1.0.20	2026-12-27
+	- Expanded dataset Name and README.md H1 to specify fNIRS modality, 57 healthy adults, and all seven paradigms while keeping the original title prefix.
+	- Corrected inaccurate 1.0.14 CHANGES wording (removed erroneous BrainVision reference on this SNIRF-only release).
+
 1.0.19	2026-12-26
 	- Removed duplicate recording sub-24_task-motorimagery (identical dataTimeSeries to sub-24_task-motoraction at source), bringing the dataset to 449 unique SNIRF recordings; updated README.md accordingly.
 	- Synced .nemar/metadata.json authors order with dataset_description.json Authors (19 authors).
@@ -20,7 +24,7 @@
 	- Remediation: CHANGES history reconciled to this release (Version 1.0.15); EthicsApprovals deduplicated to the single verbatim Zenodo record quote (ERCPN-255_99_07_2022); SourceDatasets pinned to Zenodo version record 23163739 (10.5281/zenodo.23163739); the subject mapping table removed from tree to quarantine (participant crosswalk not in release tree).
 
 1.0.14	2026-12-11
-	- Cure .gitattributes, regular-Git BrainVision headers, and 4-file derivatives/neuralreport/ QC.
+	- Updated .gitattributes for regular-Git derivatives/neuralreport/ QC (SNIRF-only release).
 
 1.0.13	2026-12-02
 	- aligned dataset Name with source metadata title.

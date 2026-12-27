@@ -1,5 +1,5 @@
 {
-  "Name": "The MULtiple PAradigms (MULPA) dataset",
+  "Name": "The MULtiple PAradigms (MULPA) dataset: fNIRS recordings of 57 healthy adults across seven paradigms (emotion, visual, motor action, motor imagery, frequency-change motor imagery, music, resting state)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-NC-4.0",
@@ -47,5 +47,5 @@
   "EthicsApprovals": [
     "Ethical approval for data collection was obtained from the Ethics Review Committee Psychology and Neuroscience at Maastricht University, the Netherlands (ERCPN-255_99_07_2022)."
   ],
-  "Version": "1.0.19"
+  "Version": "1.0.20"
 }
