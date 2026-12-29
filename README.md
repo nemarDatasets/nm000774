@@ -70,6 +70,12 @@ The source record states: "Ethical approval for data collection was obtained fro
 
 The source record describes 28 regular and 32 short-distance detectors (60 in total) and 102 regular plus 32 short-separation channels (134 source-detector pairs). Each pair was measured at two wavelengths, so `channels.tsv` lists 268 channels, 64 of them short.
 
+## Channel status
+
+1,176 of the 120,332 channel rows are marked `bad` in `*_channels.tsv`, in 176 recordings of 28 participants. For at least half of the recording they receive less than 1 % of the typical light (the median of all channels of that recording), and two tests find no heartbeat: none visible in the spectrum, and none in step with the bright channels. Most belong to `S17_D19` and `S17_D12`. The signals are unchanged.
+
+985 more rows are as dark but stay `good`: 284 show a heartbeat, 129 of them only a weak one, and 701 lie in 35 recordings where the heartbeat cannot be tested reliably. Check them before use.
+
 ## Quality checks
 
 - In `code/qc/`, 4 of the 12855 events fall after the end of their recording and none before the start.

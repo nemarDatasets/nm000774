@@ -1,86 +1,68 @@
 1.0.20	2026-12-27
-	- README: named three almost empty recordings, corrected the total duration to 39.90 h and the description of the placeholder date. No recording changed.
-	- Expanded dataset Name and README.md H1 to specify fNIRS modality, 57 healthy adults, and all seven paradigms while keeping the original title prefix.
-	- Corrected inaccurate 1.0.14 CHANGES wording (removed erroneous BrainVision reference on this SNIRF-only release).
+	- Marked 1,176 channel rows with almost no light and no heartbeat as bad; README names 985 dark rows that stay good (2026-12-28). No recording changed.
+	- README: named three almost empty recordings, corrected the total duration to 39.90 h and the description of the placeholder date.
+	- Name and README title specify fNIRS, 57 healthy adults and all seven paradigms; the original title stays as prefix.
 
 1.0.19	2026-12-26
-	- Removed duplicate recording sub-24_task-motorimagery (identical dataTimeSeries to sub-24_task-motoraction at source), bringing the dataset to 449 unique SNIRF recordings; updated README.md accordingly.
-	- Synced .nemar/metadata.json authors order with dataset_description.json Authors (19 authors).
+	- Removed the duplicate recording sub-24_task-motorimagery (identical samples to sub-24_task-motoraction at the source): 449 unique SNIRF recordings.
+	- Author order in the NEMAR metadata aligned with Authors (19).
 
 1.0.18	2026-12-25
-	- Removed contact addresses and references to other datasets from code/, and fixed a syntax error in code/pipeline/enrich.py. The shell scripts in code/pipeline/ keep redacted paths, so they are for reference and do not run as they are. No recording, channel or event file changed.
+	- code/: contact addresses and references to other datasets removed, a syntax error in code/pipeline/enrich.py fixed. The shell scripts in code/pipeline/ are for reference and do not run as they are.
 
 1.0.17	2026-12-25
-	- Recorded the removal of sourcedata/ from this copy on 2026-12-25 (NEMAR administrator edit; no recording, channel or event file changed) and removed every reference to it from the README.
-	- Completed Authors with the two creators of the source record that were missing (19 in total).
-	- Pinned the source version to v1.1 and corrected a malformed paper DOI in the README.
-	- Corrected the README account of detector and channel counts, which agree with the source record.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/; no recording, channel or event file changed.
+	- Authors completed with two creators of the source record (19 in total).
+	- Source version pinned to v1.1; malformed paper DOI corrected.
+	- README: detector and channel counts corrected; they agree with the source record.
 
 1.0.16	2026-12-20
-	- Replaced local environment paths in code/ with <PATH_TO_DATA> placeholders (no files deleted).
-	- Renamed README to README.md, documented 268 channels per recording, removed duplicate-word boilerplate, and added Directory layout section.
-	- Verified official CC-BY-NC-4.0 LICENSE file and tab-separated CHANGES formatting.
+	- Paths in code/ replaced by placeholders. README.md: 268 channels per recording, directory layout. LICENSE (CC-BY-NC-4.0) verified.
 
 1.0.15	2026-12-15
-	- Remediation: CHANGES history reconciled to this release (Version 1.0.15); EthicsApprovals deduplicated to the single verbatim Zenodo record quote (ERCPN-255_99_07_2022); SourceDatasets pinned to Zenodo version record 23163739 (10.5281/zenodo.23163739); the subject mapping table removed from tree to quarantine (participant crosswalk not in release tree).
+	- EthicsApprovals reduced to the verbatim quote of the Zenodo record (ERCPN-255_99_07_2022); SourceDatasets pinned to 10.5281/zenodo.23163739. One table removed.
 
 1.0.14	2026-12-11
-	- Updated .gitattributes for regular-Git derivatives/neuralreport/ QC (SNIRF-only release).
+	- Updated .gitattributes for derivatives/neuralreport/.
 
 1.0.13	2026-12-02
-	- aligned dataset Name with source metadata title.
-	- aligned README H1 title with dataset Name.
-	- normalized SourceDatasets DOI to bare identifier.
-	- removed 3 auxiliary document/image/debris file(s).
-	- added README citation section.
-	- added conditional licence and ethics status section.
-	- added factual at-a-glance summary.
-	- Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+	- Name and README title aligned with the source title. README: citation, licence, ethics and at-a-glance sections. Removed 3 auxiliary files.
 
 1.0.12	2026-11-30
-	- CHANGES rewritten as a consistent, dated release history; no data changed.
+	- CHANGES rewritten as a dated history; no data changed.
 
 1.0.11	2026-11-30
-	- Name set to "The MULtiple PAradigms (MULPA) dataset (fNIRS)" on 2026-11-20.
-	- README: the mapping from source codes to BIDS labels is stated to be in the subject mapping table (it said the mapping was not included).
+	- Name set to "The MULtiple PAradigms (MULPA) dataset (fNIRS)" (2026-11-20). README wording.
 
 1.0.10	2026-11-18
-	- Remaining notes on the distribution of this dataset (the source notes, code/ notes) corrected; the source licence permits redistribution.
+	- Notes on distribution corrected.
 
 1.0.9	2026-11-18
-	- source licence note: wording on redistribution corrected; the source licence permits redistribution.
+	- Source licence note corrected.
 
 1.0.8	2026-11-18
-	- LICENSE added with the full licence text; Version field added to dataset_description.json.
+	- LICENSE and Version added.
 
 1.0.7	2026-11-18
-	- README: wording on the distribution of this dataset corrected; the source licence permits redistribution.
-	- dataset_description.json: GeneratedBy description reworded accordingly.
+	- README and GeneratedBy: wording on distribution.
 
 1.0.6	2026-11-14
-	- Name changed to "fNIRS, ECG, EDA, PPG, respiration and motion during rest and several tasks in adults (Raible et al. 2026)"; README title updated to match.
-	- GeneratedBy CodeURL now points to the conversion code in code/.
+	- Name changed (no longer in use). GeneratedBy CodeURL points to code/.
 
 1.0.5	2026-11-13
+	- No description recorded.
 
 1.0.4	2026-11-11
-	- derivatives/fnirs-montage/ added: montage derivative with the optode and channel positions of the recordings (121 files).
+	- derivatives/fnirs-montage/ added (121 files).
 
 1.0.3	2026-11-09
-	- paper text added to sourcedata: plain text of the paper (with its licence note, LICENSE.txt).
-	- dataset_description.json: EthicsApprovals added.
-	- README "Known issues": 3 differences between the repository record and the data recorded; the data were kept.
+	- EthicsApprovals added. README: 3 differences between the repository record and the data; the data were kept.
 
 1.0.2	2026-11-05
-	- code/processing/ added: one-command fNIRS processing (config.py, fnirs_pipeline.py).
-	- Name changed to "fNIRS across multiple paradigms in adults (Raible et al. 2026)"; README title updated to match.
-	- The participant-code to BIDS-label table moved from code/review/ to the subject mapping table.
+	- code/processing/ added. Name changed (no longer in use).
 
 1.0.1	2026-11-05
-	- source release folder added to sourcedata: the 0 files of the original release as downloaded (1 left out for privacy, listed in EXCLUDED.tsv), with a checksum manifest (MANIFEST.tsv); the source notes and licence note describe origin and licence.
-	- code/ added: the conversion code with run.sh to reproduce the conversion, and review reports.
-	- code/qc/ added: QC results (unit and channel-layout checks).
-	- CHANGES added.
+	- code/ and code/qc/ added: conversion code, review reports, QC results.
 
 1.0.0	2026-11-05
-	- Initial release: conversion to BIDS (BIDS-NIRS, SNIRF) of the public data release "The MULtiple PAradigms (MULPA) dataset" (doi:10.5281/zenodo.23163739): 57 participants, 450 recordings. The dataset Name was "The MULtiple PAradigms (MULPA) dataset (fNIRS)".
+	- Initial release: BIDS-NIRS (SNIRF) conversion of "The MULtiple PAradigms (MULPA) dataset" (doi:10.5281/zenodo.23163739): 57 participants, 450 recordings.
